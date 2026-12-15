@@ -1,0 +1,39 @@
+{
+  "repo": "JiaSai67/TuohuangAutoFarm",
+  "sealed": true,
+  "generated_at": "2026-12-15T18:24:25",
+  "js": {
+    "file": "tuohuang_autofarm.user.js",
+    "version": "1.3.3",
+    "source_sha256": "c4fbb390f4fae7ae318f48e51d8c8c4b10172b66987809fb03c26cbbcc6b3eee",
+    "sealed_file": "updates/tuohuang_script.dat",
+    "sealed_sha256": "3bf9d92de4e14870a3ae56e40fa3d9d602ac3d9077467015c936c3b388690505",
+    "sealed_size": 210192,
+    "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_script.dat"
+  },
+  "remote_ui": {
+    "file": "remote_ui.html",
+    "source_sha256": "9fe1a4cfd68408b6c59ce0cbd610c6d0b3c41cb7abf64e4edc07486e0e1a8656",
+    "sealed_file": "updates/remote_ui.dat",
+    "sealed_sha256": "a6f08f548150675c58639a3b2489c93efbcaa9fcc41215df0b3a27da3afcb778",
+    "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/remote_ui.dat"
+  },
+  "core_patch": {
+    "version": "1.2.7",
+    "min_app_version": "1.2.7",
+    "sealed_file": "updates/tuohuang_core.bin",
+    "modules": 10,
+    "sealed_size": 323828,
+    "sealed_sha256": "3a36c333f78eec6e65850c66a5b041ab9fe02fb5492a0a173f118bb81ec41403",
+    "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_core.bin"
+  },
+  "exe": {
+    "file": "TuohuangAutoFarm_V1.2.7.exe",
+    "version": "1.2.7",
+    "tag_name": "v1.2.7",
+    "sha256": "0c66fd93b691cd218fa06b8dffe256dbbcfad422a85e0393f80ef6927c001cd8",
+    "size": 108627222,
+    "download_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/download/v1.2.7/TuohuangAutoFarm_V1.2.7.exe",
+    "release_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/tag/v1.2.7"
+  }
+}
