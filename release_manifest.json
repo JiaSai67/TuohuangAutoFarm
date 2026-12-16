@@ -1,21 +1,21 @@
 {
   "repo": "JiaSai67/TuohuangAutoFarm",
   "sealed": true,
-  "generated_at": "2026-12-17T05:12:11",
+  "generated_at": "2026-12-17T06:44:02",
   "js": {
     "file": "tuohuang_autofarm.user.js",
-    "version": "1.4.1",
-    "source_sha256": "3c390aae27e8b26011d4dc05d4f262fd1b65dd2f1656d2c171c6fe68db7088da",
+    "version": "1.4.2",
+    "source_sha256": "44e88b3b8110377773f76c0601ae21974f71748b0a5c17e6cd13a77402136e0b",
     "sealed_file": "updates/tuohuang_script.dat",
-    "sealed_sha256": "db65c98ec5af1d907bf355a98f2137825caff87a729e656dd7a36a61f128272c",
-    "sealed_size": 224438,
+    "sealed_sha256": "d5e24637501b86f5195844298d71c481f3f4fe423f0d416853bf0baabfb2c2f0",
+    "sealed_size": 228601,
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_script.dat"
   },
   "remote_ui": {
     "file": "remote_ui.html",
-    "source_sha256": "db7a20c268ddf47ae40d282291b003e595c6fe24ffce63f5c909104899713586",
+    "source_sha256": "43f8e0c789b4c52e3a2f480ebf7a545f2ff4796a8d57afadc565ee460518364e",
     "sealed_file": "updates/remote_ui.dat",
-    "sealed_sha256": "f0f8663200cdfde30c59def944cf42db9551bb74f098b42af356facec465992c",
+    "sealed_sha256": "6b5795c96e411ef1e3da48e77a03a538f6afbb28be9baf8ba6bab19e0cd45575",
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/remote_ui.dat"
   },
   "core_patch": {
@@ -23,8 +23,8 @@
     "min_app_version": "1.2.7",
     "sealed_file": "updates/tuohuang_core.bin",
     "modules": 10,
-    "sealed_size": 338070,
-    "sealed_sha256": "088c89b9c3583f5c4ad81b8718cfbe4ccee78e882fd19b4cc838b226e1bef688",
+    "sealed_size": 338082,
+    "sealed_sha256": "4b541877b381fdf400db1ad196ff87207942e116b98a046d4bedc56cdc5682ec",
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_core.bin"
   },
   "exe": {
