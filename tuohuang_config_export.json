@@ -1,9 +1,6 @@
 {
   "sanitized": true,
-  "exportedAt": "2026-12-12T04:35:20.065Z",
   "activeCfg": {
-    "mapIndex": "6",
-    "diffIndex": "3",
     "pollMs": 380,
     "alwaysCheckBag": true,
     "minFreeSlots": 239,
@@ -45,9 +42,9 @@
     },
     "bulkKeepAffix": false,
     "tierOrder": [
-      "skill",
+      "talent",
       "affix",
-      "talent"
+      "skill"
     ],
     "fallbackMode": "passive-first",
     "useBanishOnIgnore": true,
@@ -58,10 +55,11 @@
     "jobRules": {
       "shadower": {
         "jobName": "暗影神偷",
+        "updatedAt": "2026-12-16T19:54:49.036Z",
         "tierOrder": [
           "talent",
-          "skill",
-          "affix"
+          "affix",
+          "skill"
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -69,34 +67,35 @@
         "showLockedTalents": false,
         "forcePickMinRarity": "3",
         "autoDodgeBoss": true,
-        "dodgeSkillId": "4221001",
+        "dodgeSkillId": "auto",
         "rules": {
           "talent:shadower:4201005:wheel": {
-            "state": "normal"
+            "state": "prefer"
           },
           "talent:shadower:4201005:wheel:speed": {
-            "state": "normal"
+            "state": "prefer"
           },
           "talent:shadower:4201005:burst": {
-            "state": "normal"
+            "state": "prefer"
           },
           "talent:shadower:4201005:burst:judge": {
-            "state": "normal"
+            "state": "prefer"
           },
           "talent:shadower:4211006:thief": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:shadower:4221001:shade": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:shadower:4221001:shade:spirit": {
             "state": "normal"
           },
           "talent:shadower:4221001:blood": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:shadower:4221001:blood:feast": {
-            "state": "normal"
+            "state": "ignore"
           },
           "affix:傷害": {
             "state": "normal"
@@ -147,13 +146,16 @@
             "state": "ignore"
           },
           "active:4201005": {
-            "state": "prefer"
+            "state": "normal"
           },
           "active:4211006": {
-            "state": "normal"
+            "state": "ignore"
           },
           "active:4221001": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": false,
+            "skillAffix": "cd",
+            "skillAffixEnabled": true
           },
           "active:4221007": {
             "state": "ignore"
@@ -183,7 +185,7 @@
             "state": "normal"
           },
           "talent:shadower:4211006:thief:art": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:shadower:4211006:thief:stun": {
             "state": "normal"
@@ -213,22 +215,23 @@
             "state": "normal"
           },
           "talent:shadower:4221007:charge": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:shadower:4221007:charge:tower": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:shadower:4221007:charge:cycle": {
             "state": "normal"
           }
         },
         "ruleOrder": [
-          "active:4201005",
-          "affix:冷卻",
           "talent:shadower:4201005:wheel",
           "talent:shadower:4201005:wheel:speed",
           "talent:shadower:4201005:burst",
           "talent:shadower:4201005:burst:judge",
+          "affix:冷卻",
+          "talent:shadower:4221001:shade:spirit",
+          "talent:shadower:4221001:shade",
           "talent:shadower:4211002:chain",
           "talent:shadower:4211002:chain:wind",
           "talent:shadower:4211002:chain:back",
@@ -237,30 +240,26 @@
           "talent:shadower:4211002:fall:burst",
           "talent:shadower:4201005:wheel:wave",
           "talent:shadower:4201005:burst:meteor",
-          "talent:shadower:4211006:thief",
-          "talent:shadower:4211006:thief:art",
           "talent:shadower:4211006:thief:stun",
           "talent:shadower:4211006:missile",
           "talent:shadower:4211006:missile:cloud",
           "talent:shadower:4211006:missile:giant",
-          "talent:shadower:4221001:shade",
-          "talent:shadower:4221001:shade:spirit",
           "talent:shadower:4221001:shade:chain",
-          "talent:shadower:4221001:blood",
-          "talent:shadower:4221001:blood:feast",
           "talent:shadower:4221001:blood:mark",
           "talent:shadower:4221007:stun",
           "talent:shadower:4221007:stun:back",
           "talent:shadower:4221007:stun:push",
-          "talent:shadower:4221007:charge",
-          "talent:shadower:4221007:charge:tower",
           "talent:shadower:4221007:charge:cycle",
-          "active:4221001",
-          "active:4211006",
-          "affix:傷害",
           "affix:範圍",
-          "active:4211002",
-          "active:4221007",
+          "affix:傷害",
+          "active:4201005",
+          "active:4221001",
+          "talent:shadower:4221007:charge:tower",
+          "talent:shadower:4221007:charge",
+          "talent:shadower:4221001:blood:feast",
+          "talent:shadower:4221001:blood",
+          "talent:shadower:4211006:thief:art",
+          "talent:shadower:4211006:thief",
           "affix:反彈",
           "affix:召喚數",
           "affix:鬥氣球",
@@ -272,11 +271,15 @@
           "affix:連鎖",
           "affix:發數",
           "affix:目標",
-          "affix:持續"
+          "affix:持續",
+          "active:4221007",
+          "active:4211006",
+          "active:4211002"
         ]
       },
       "bishop": {
         "jobName": "主教",
+        "updatedAt": "",
         "tierOrder": [
           "skill",
           "affix",
@@ -301,17 +304,20 @@
             "onlyOnce": true
           },
           "talent:tpd_bishop_021": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_022": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_011": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_012": {
             "state": "normal",
-            "onlyOnce": false
+            "onlyOnce": true
           },
           "talent:tpd_bishop_033": {
             "state": "normal"
@@ -320,10 +326,12 @@
             "state": "normal"
           },
           "talent:tpd_bishop_036": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_038": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "affix:傷害": {
             "state": "ignore"
@@ -332,7 +340,7 @@
             "state": "ignore"
           },
           "affix:冷卻": {
-            "state": "normal"
+            "state": "prefer"
           },
           "affix:持續": {
             "state": "ignore"
@@ -341,7 +349,7 @@
             "state": "ignore"
           },
           "affix:發數": {
-            "state": "prefer",
+            "state": "normal",
             "targetSkill": "神聖之箭"
           },
           "affix:連鎖": {
@@ -378,10 +386,10 @@
             "state": "ignore"
           },
           "active:2301005": {
-            "state": "prefer"
+            "state": "normal"
           },
           "active:2301002": {
-            "state": "normal"
+            "state": "prefer"
           },
           "active:2321008": {
             "state": "normal"
@@ -411,19 +419,21 @@
             "state": "normal"
           },
           "talent:tpd_bishop_026": {
-            "state": "normal"
+            "state": "prefer",
+            "onlyOnce": false
           },
           "talent:tpd_bishop_027": {
             "state": "normal"
           },
           "talent:tpd_bishop_028": {
-            "state": "normal"
+            "state": "ignore",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_029": {
             "state": "normal"
           },
           "talent:tpd_bishop_030": {
-            "state": "normal",
+            "state": "prefer",
             "onlyOnce": true
           },
           "talent:tpd_bishop_031": {
@@ -448,7 +458,8 @@
             "state": "normal"
           },
           "talent:tpd_bishop_025": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:tpd_bishop_013": {
             "state": "normal"
@@ -470,13 +481,14 @@
           }
         },
         "ruleOrder": [
-          "active:2301005",
-          "affix:發數",
-          "active:2321008",
+          "talent:tpd_bishop_026",
           "active:2301002",
           "affix:冷卻",
-          "talent:tpd_bishop_020",
           "talent:tpd_bishop_030",
+          "active:2301005",
+          "active:2321008",
+          "affix:發數",
+          "talent:tpd_bishop_020",
           "talent:tpd_bishop_012",
           "talent:tpd_bishop_008",
           "talent:tpd_bishop_009",
@@ -495,9 +507,7 @@
           "talent:tpd_bishop_006",
           "talent:tpd_bishop_007",
           "talent:tpd_bishop_010",
-          "talent:tpd_bishop_026",
           "talent:tpd_bishop_027",
-          "talent:tpd_bishop_028",
           "talent:tpd_bishop_029",
           "talent:tpd_bishop_031",
           "talent:tpd_bishop_032",
@@ -527,21 +537,23 @@
           "affix:傷害",
           "affix:目標",
           "affix:範圍",
-          "affix:持續"
+          "affix:持續",
+          "talent:tpd_bishop_028"
         ]
       },
       "fp": {
         "jobName": "火毒",
+        "updatedAt": "",
         "tierOrder": [
-          "skill",
+          "affix",
           "talent",
-          "affix"
+          "skill"
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
         "showLockedTalents": false,
-        "forcePickMinRarity": "off",
+        "forcePickMinRarity": "3",
         "autoDodgeBoss": true,
         "dodgeSkillId": "basic",
         "rules": {
@@ -549,10 +561,11 @@
             "state": "normal"
           },
           "talent:tmwijjicu2ks": {
-            "state": "prefer"
+            "state": "ignore"
           },
           "talent:tmwijjm183dk": {
-            "state": "prefer"
+            "state": "ignore",
+            "onlyOnce": true
           },
           "talent:tmwijr2516vq": {
             "state": "normal"
@@ -567,13 +580,14 @@
             "state": "normal"
           },
           "talent:tmwikmt26lug": {
-            "state": "prefer"
+            "state": "ignore"
           },
           "talent:tmwiknmk2n33": {
             "state": "normal"
           },
           "talent:tmwikr8y3oz8": {
-            "state": "prefer"
+            "state": "ignore",
+            "onlyOnce": true
           },
           "talent:tmwiksk9fp78": {
             "state": "normal"
@@ -582,16 +596,20 @@
             "state": "ignore"
           },
           "talent:tmwiky6npryr": {
-            "state": "prefer"
+            "state": "prefer",
+            "onlyOnce": true
           },
           "talent:tmwikyniosvf": {
-            "state": "prefer"
+            "state": "prefer",
+            "onlyOnce": true
           },
           "talent:tmwikz9spt5t": {
-            "state": "prefer"
+            "state": "prefer",
+            "onlyOnce": true
           },
           "talent:tmwil06r3ulr": {
-            "state": "prefer"
+            "state": "prefer",
+            "onlyOnce": true
           },
           "talent:tmwil0xumv2a": {
             "state": "ignore"
@@ -639,13 +657,13 @@
             "state": "normal"
           },
           "talent:tmwilrukb1dgi": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:tmwilwz3p1fwl": {
             "state": "normal"
           },
           "talent:tmwilxk6x1gk1": {
-            "state": "normal"
+            "state": "ignore"
           },
           "talent:tmwilyfhp1i2z": {
             "state": "normal"
@@ -699,7 +717,7 @@
             "state": "normal"
           },
           "affix:冷卻": {
-            "state": "prefer"
+            "state": "normal"
           },
           "affix:持續": {
             "state": "normal"
@@ -756,15 +774,24 @@
         "ruleOrder": [
           "active:2101005",
           "talent:tmwikyniosvf",
-          "talent:tmwijjm183dk",
-          "talent:tmwikr8y3oz8",
           "talent:tmwikz9spt5t",
           "talent:tmwiky6npryr",
           "talent:tmwil06r3ulr",
-          "talent:tmwijjicu2ks",
-          "talent:tmwikmt26lug",
           "affix:發數",
           "affix:冷卻",
+          "affix:射程",
+          "affix:攻擊距離",
+          "affix:傷害",
+          "affix:範圍",
+          "affix:持續",
+          "affix:目標",
+          "affix:連鎖",
+          "affix:貫穿",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
           "talent:tmwijj3pb1c2",
           "talent:tmwijr2516vq",
           "talent:tmwijs07y7nh",
@@ -782,9 +809,7 @@
           "talent:tmwilh6l819au",
           "talent:tmwiljqgz1a41",
           "talent:tmwilq8ib1cw",
-          "talent:tmwilrukb1dgi",
           "talent:tmwilwz3p1fwl",
-          "talent:tmwilxk6x1gk1",
           "talent:tmwilyfhp1i2z",
           "talent:tmwilyvxo1jio",
           "talent:tmwilyyod1k2e",
@@ -800,33 +825,27 @@
           "talent:tfill_004",
           "talent:tfill_005",
           "talent:tfill_006",
-          "affix:射程",
-          "affix:攻擊距離",
-          "affix:傷害",
-          "affix:範圍",
-          "affix:持續",
-          "affix:目標",
-          "affix:連鎖",
-          "affix:貫穿",
-          "affix:衝刺",
-          "affix:鬥氣範圍",
-          "affix:鬥氣球",
-          "affix:召喚數",
-          "affix:反彈",
-          "active:2001005",
-          "active:2121007",
-          "active:2111003",
-          "active:2111002",
+          "talent:tmwilxk6x1gk1",
+          "talent:tmwilrukb1dgi",
+          "talent:tmwijjicu2ks",
+          "talent:tmwikmt26lug",
+          "talent:tmwikr8y3oz8",
+          "talent:tmwijjm183dk",
           "talent:tmwikwnn6qb9",
           "talent:tmwil0xumv2a",
           "talent:tmwil19o0wwc",
           "talent:tmwil1c9txum",
           "talent:tmwil4gk5105g",
-          "talent:tmwil6ezw11dx"
+          "talent:tmwil6ezw11dx",
+          "active:2001005",
+          "active:2121007",
+          "active:2111003",
+          "active:2111002"
         ]
       },
       "marksman": {
         "jobName": "神射手",
+        "updatedAt": "2026-12-16T09:46:21.235Z",
         "tierOrder": [
           "skill",
           "talent",
@@ -871,13 +890,16 @@
             "state": "normal"
           },
           "talent:marksman:3221001:turret": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:marksman:3221001:turret:storm": {
-            "state": "ignore"
+            "state": "normal",
+            "onlyOnce": true
           },
           "talent:marksman:3221007:exec": {
-            "state": "normal"
+            "state": "prefer",
+            "onlyOnce": true
           },
           "talent:marksman:3221007:exec:blood": {
             "state": "normal"
@@ -889,10 +911,11 @@
             "state": "normal"
           },
           "talent:marksman:3221007:triple": {
-            "state": "normal"
+            "state": "prefer",
+            "onlyOnce": false
           },
           "talent:marksman:3221007:triple:hunt": {
-            "state": "prefer"
+            "state": "normal"
           },
           "affix:傷害": {
             "state": "normal"
@@ -946,21 +969,107 @@
             "state": "ignore"
           },
           "active:3211004": {
-            "state": "normal"
+            "state": "ignore"
           },
           "active:3221001": {
-            "state": "prefer"
+            "state": "normal"
           },
           "active:3221007": {
+            "state": "prefer",
+            "skillAffix": "cd",
+            "skillAffixEnabled": true,
+            "onlyOnce": false
+          },
+          "talent:marksman:3221001:spin": {
+            "state": "normal"
+          },
+          "talent:marksman:3221001:spin:knock": {
+            "state": "normal"
+          },
+          "talent:marksman:3221007:exec:blast": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:marksman:3201005:heavy": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:heavy:chain": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:heavy:pin": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:heart:bind": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:bounce": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:bounce:split": {
+            "state": "normal"
+          },
+          "talent:marksman:3201005:bounce:back": {
+            "state": "normal"
+          },
+          "talent:marksman:3211003:field": {
+            "state": "normal"
+          },
+          "talent:marksman:3211003:field:freeze": {
+            "state": "normal"
+          },
+          "talent:marksman:3211003:field:crystal": {
+            "state": "normal"
+          },
+          "talent:marksman:3211003:shard:seek": {
+            "state": "normal"
+          },
+          "talent:marksman:3211003:phoenix:circle": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:cage": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:cage:shrink": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:cage:ring": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:sky": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:sky:chain": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:sky:focus": {
+            "state": "normal"
+          },
+          "talent:marksman:3211004:wave:rise": {
+            "state": "normal"
+          },
+          "talent:marksman:3221001:spin:stun": {
+            "state": "normal"
+          },
+          "talent:marksman:3221001:twin:focus": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:marksman:3221001:turret:final": {
+            "state": "normal"
+          },
+          "talent:marksman:3221007:king:breath": {
+            "state": "normal"
+          },
+          "talent:marksman:3221007:triple:head": {
             "state": "normal"
           }
         },
         "ruleOrder": [
-          "active:3221001",
-          "talent:marksman:3221007:triple:hunt",
           "affix:冷卻",
-          "active:3211004",
           "active:3221007",
+          "talent:marksman:3221007:exec",
+          "talent:marksman:3221007:triple",
+          "active:3221001",
           "talent:marksman:3221001:turret",
           "talent:marksman:3221001:twin:spread",
           "talent:marksman:3221001:twin",
@@ -972,11 +1081,38 @@
           "talent:marksman:3211003:phoenix:tomb",
           "talent:marksman:3211004:wave",
           "talent:marksman:3211004:wave:echo",
-          "talent:marksman:3221007:exec",
           "talent:marksman:3221007:exec:blood",
           "talent:marksman:3221007:king",
           "talent:marksman:3221007:king:armor",
-          "talent:marksman:3221007:triple",
+          "talent:marksman:3221001:spin",
+          "talent:marksman:3221001:spin:knock",
+          "talent:marksman:3221007:exec:blast",
+          "talent:marksman:3221007:triple:hunt",
+          "talent:marksman:3201005:heavy",
+          "talent:marksman:3221001:turret:storm",
+          "talent:marksman:3201005:heavy:chain",
+          "talent:marksman:3201005:heavy:pin",
+          "talent:marksman:3201005:heart:bind",
+          "talent:marksman:3201005:bounce",
+          "talent:marksman:3201005:bounce:split",
+          "talent:marksman:3201005:bounce:back",
+          "talent:marksman:3211003:field",
+          "talent:marksman:3211003:field:freeze",
+          "talent:marksman:3211003:field:crystal",
+          "talent:marksman:3211003:shard:seek",
+          "talent:marksman:3211003:phoenix:circle",
+          "talent:marksman:3211004:cage",
+          "talent:marksman:3211004:cage:shrink",
+          "talent:marksman:3211004:cage:ring",
+          "talent:marksman:3211004:sky",
+          "talent:marksman:3211004:sky:chain",
+          "talent:marksman:3211004:sky:focus",
+          "talent:marksman:3211004:wave:rise",
+          "talent:marksman:3221001:spin:stun",
+          "talent:marksman:3221001:twin:focus",
+          "talent:marksman:3221001:turret:final",
+          "talent:marksman:3221007:king:breath",
+          "talent:marksman:3221007:triple:head",
           "affix:傷害",
           "affix:範圍",
           "affix:持續",
@@ -991,13 +1127,14 @@
           "affix:鬥氣球",
           "affix:召喚數",
           "affix:反彈",
+          "active:3211004",
           "active:3211003",
-          "active:3201005",
-          "talent:marksman:3221001:turret:storm"
+          "active:3201005"
         ]
       },
       "il": {
         "jobName": "冰雷",
+        "updatedAt": "2026-12-16T08:09:33.730Z",
         "tierOrder": [
           "affix",
           "talent",
@@ -1070,11 +1207,19 @@
           },
           "active:2221007": {
             "state": "ignore"
+          },
+          "talent:tmwjorma7r8t": {
+            "state": "prefer"
+          },
+          "talent:tmwjou9qly97": {
+            "state": "prefer"
           }
         },
         "ruleOrder": [
           "affix:發數",
           "active:2211003",
+          "talent:tmwjorma7r8t",
+          "talent:tmwjou9qly97",
           "affix:冷卻",
           "affix:傷害",
           "affix:反彈",
@@ -1097,6 +1242,7 @@
       },
       "evan": {
         "jobName": "龍魔導",
+        "updatedAt": "2026-12-16T08:11:05.019Z",
         "tierOrder": [
           "skill",
           "talent",
@@ -1165,7 +1311,10 @@
             "state": "ignore"
           },
           "active:22171002": {
-            "state": "normal"
+            "state": "normal",
+            "skillAffix": "cd",
+            "skillAffixEnabled": true,
+            "onlyOnce": false
           },
           "active:22181001": {
             "state": "ignore"
@@ -1376,16 +1525,17 @@
       },
       "nightlord": {
         "jobName": "夜使者",
+        "updatedAt": "2026-12-14T20:18:34.987Z",
         "tierOrder": [
+          "skill",
           "talent",
-          "affix",
-          "skill"
+          "affix"
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
         "showLockedTalents": false,
-        "forcePickMinRarity": "off",
+        "forcePickMinRarity": "3",
         "autoDodgeBoss": true,
         "dodgeSkillId": "auto",
         "rules": {
@@ -1474,10 +1624,10 @@
             "state": "normal"
           },
           "active:4001344": {
-            "state": "normal"
+            "state": "ignore"
           },
           "active:4121004": {
-            "state": "normal"
+            "state": "ignore"
           },
           "active:4111005": {
             "state": "normal"
@@ -1486,10 +1636,108 @@
             "state": "normal"
           },
           "active:4121007": {
+            "state": "ignore"
+          },
+          "talent:nightlord:4121007:homing:highest": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:chain": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:chain:ignite": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:chain:scatter": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:flame": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:flame:flare": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:mine": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:mine:cluster": {
+            "state": "normal"
+          },
+          "talent:nightlord:4001344:mine:launch": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:pursue": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:pursue:finish": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:pursue:armor": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:afterimage": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:afterimage:twins": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:afterimage:return": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:chain": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:slam": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:slam:giant": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121004:slam:echo": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:return": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:return:fastback": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:return:sweep": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:giant": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:giant:push": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:giant:split": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111005:storm:bleed": {
+            "state": "normal"
+          },
+          "talent:nightlord:4111002:orbit:decoy": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121007:fan:five": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121007:pierce": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121007:pierce:bone": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121007:pierce:ramp": {
+            "state": "normal"
+          },
+          "talent:nightlord:4121007:pierce:fork": {
             "state": "normal"
           }
         },
         "ruleOrder": [
+          "active:4111005",
+          "active:4111002",
           "talent:nightlord:4111005:storm",
           "talent:nightlord:4111005:storm:pull",
           "talent:nightlord:4111005:four",
@@ -1503,6 +1751,38 @@
           "talent:nightlord:4121007:homing:retarget",
           "talent:nightlord:4121007:fan",
           "talent:nightlord:4121007:fan:rain",
+          "talent:nightlord:4121007:homing:highest",
+          "talent:nightlord:4001344:chain",
+          "talent:nightlord:4001344:chain:ignite",
+          "talent:nightlord:4001344:chain:scatter",
+          "talent:nightlord:4001344:flame",
+          "talent:nightlord:4001344:flame:flare",
+          "talent:nightlord:4001344:mine",
+          "talent:nightlord:4001344:mine:cluster",
+          "talent:nightlord:4001344:mine:launch",
+          "talent:nightlord:4121004:pursue",
+          "talent:nightlord:4121004:pursue:finish",
+          "talent:nightlord:4121004:pursue:armor",
+          "talent:nightlord:4121004:afterimage",
+          "talent:nightlord:4121004:afterimage:twins",
+          "talent:nightlord:4121004:afterimage:return",
+          "talent:nightlord:4121004:chain",
+          "talent:nightlord:4121004:slam",
+          "talent:nightlord:4121004:slam:giant",
+          "talent:nightlord:4121004:slam:echo",
+          "talent:nightlord:4111005:return",
+          "talent:nightlord:4111005:return:fastback",
+          "talent:nightlord:4111005:return:sweep",
+          "talent:nightlord:4111005:giant",
+          "talent:nightlord:4111005:giant:push",
+          "talent:nightlord:4111005:giant:split",
+          "talent:nightlord:4111005:storm:bleed",
+          "talent:nightlord:4111002:orbit:decoy",
+          "talent:nightlord:4121007:fan:five",
+          "talent:nightlord:4121007:pierce",
+          "talent:nightlord:4121007:pierce:bone",
+          "talent:nightlord:4121007:pierce:ramp",
+          "talent:nightlord:4121007:pierce:fork",
           "affix:傷害",
           "affix:範圍",
           "affix:冷卻",
@@ -1518,58 +1798,779 @@
           "affix:鬥氣球",
           "affix:召喚數",
           "affix:反彈",
-          "active:4001344",
+          "active:4121007",
           "active:4121004",
-          "active:4111005",
-          "active:4111002",
-          "active:4121007"
+          "active:4001344"
+        ]
+      },
+      "dualblade": {
+        "jobName": "影武者",
+        "updatedAt": "2026-12-16T08:01:41.094Z",
+        "tierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "fallbackMode": "passive-first",
+        "useBanishOnIgnore": true,
+        "useRerollOnMiss": true,
+        "showLockedTalents": false,
+        "forcePickMinRarity": "3",
+        "autoDodgeBoss": true,
+        "dodgeSkillId": "auto",
+        "rules": {
+          "affix:傷害": {
+            "state": "normal"
+          },
+          "affix:範圍": {
+            "state": "normal"
+          },
+          "affix:冷卻": {
+            "state": "prefer"
+          },
+          "affix:持續": {
+            "state": "normal"
+          },
+          "affix:目標": {
+            "state": "normal"
+          },
+          "affix:發數": {
+            "state": "normal"
+          },
+          "affix:連鎖": {
+            "state": "normal"
+          },
+          "affix:貫穿": {
+            "state": "normal"
+          },
+          "affix:射程": {
+            "state": "normal"
+          },
+          "affix:攻擊距離": {
+            "state": "normal"
+          },
+          "affix:衝刺": {
+            "state": "normal"
+          },
+          "affix:鬥氣範圍": {
+            "state": "normal"
+          },
+          "affix:鬥氣球": {
+            "state": "normal"
+          },
+          "affix:召喚數": {
+            "state": "normal"
+          },
+          "affix:反彈": {
+            "state": "normal"
+          },
+          "active:4311003": {
+            "state": "ignore"
+          },
+          "active:4331005": {
+            "state": "ignore"
+          },
+          "active:4341004": {
+            "state": "normal"
+          },
+          "active:4341009": {
+            "state": "ignore"
+          },
+          "active:4341003": {
+            "state": "ignore"
+          },
+          "talent:dualblade:4311003:blood": {
+            "state": "normal"
+          },
+          "talent:dualblade:4311003:blood:burst": {
+            "state": "normal"
+          },
+          "talent:dualblade:4311003:blood:cliff": {
+            "state": "normal"
+          },
+          "talent:dualblade:4311003:dance": {
+            "state": "normal"
+          },
+          "talent:dualblade:4311003:dance:spin": {
+            "state": "normal"
+          },
+          "talent:dualblade:4311003:dance:owl": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:fall": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:fall:launch": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:fall:after": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:leaf": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:leaf:boom": {
+            "state": "normal"
+          },
+          "talent:dualblade:4331005:leaf:bounce": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341004:whirl": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341004:whirl:haste": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341004:whirl:rain": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341004:ring": {
+            "state": "prefer"
+          },
+          "talent:dualblade:4341004:ring:guard": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341004:ring:scatter": {
+            "state": "prefer"
+          },
+          "talent:dualblade:4341009:reap": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341009:reap:surge": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341009:reap:rend": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341009:focus": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341009:focus:expose": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341009:focus:pierce": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:chain": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:chain:fire": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:chain:frost": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:big": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:big:line": {
+            "state": "normal"
+          },
+          "talent:dualblade:4341003:big:wave": {
+            "state": "normal"
+          }
+        },
+        "ruleOrder": [
+          "affix:冷卻",
+          "talent:dualblade:4341004:ring",
+          "talent:dualblade:4341004:ring:scatter",
+          "talent:dualblade:4311003:blood",
+          "talent:dualblade:4311003:blood:burst",
+          "talent:dualblade:4311003:blood:cliff",
+          "talent:dualblade:4311003:dance",
+          "talent:dualblade:4311003:dance:spin",
+          "talent:dualblade:4311003:dance:owl",
+          "talent:dualblade:4331005:fall",
+          "talent:dualblade:4331005:fall:launch",
+          "talent:dualblade:4331005:fall:after",
+          "talent:dualblade:4331005:leaf",
+          "talent:dualblade:4331005:leaf:boom",
+          "talent:dualblade:4331005:leaf:bounce",
+          "talent:dualblade:4341004:whirl",
+          "talent:dualblade:4341004:whirl:haste",
+          "talent:dualblade:4341004:whirl:rain",
+          "talent:dualblade:4341004:ring:guard",
+          "talent:dualblade:4341009:reap",
+          "talent:dualblade:4341009:reap:surge",
+          "talent:dualblade:4341009:reap:rend",
+          "talent:dualblade:4341009:focus",
+          "talent:dualblade:4341009:focus:expose",
+          "talent:dualblade:4341009:focus:pierce",
+          "talent:dualblade:4341003:chain",
+          "talent:dualblade:4341003:chain:fire",
+          "talent:dualblade:4341003:chain:frost",
+          "talent:dualblade:4341003:big",
+          "talent:dualblade:4341003:big:line",
+          "talent:dualblade:4341003:big:wave",
+          "affix:傷害",
+          "affix:範圍",
+          "affix:持續",
+          "affix:目標",
+          "affix:發數",
+          "affix:連鎖",
+          "affix:貫穿",
+          "affix:射程",
+          "affix:攻擊距離",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
+          "active:4341004",
+          "active:4341003",
+          "active:4341009",
+          "active:4331005",
+          "active:4311003"
+        ]
+      },
+      "bowmaster": {
+        "jobName": "箭神",
+        "updatedAt": "2026-12-16T07:56:40.498Z",
+        "tierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "fallbackMode": "passive-first",
+        "useBanishOnIgnore": true,
+        "useRerollOnMiss": true,
+        "showLockedTalents": false,
+        "forcePickMinRarity": "3",
+        "autoDodgeBoss": true,
+        "dodgeSkillId": "3121004",
+        "rules": {
+          "affix:傷害": {
+            "state": "prefer"
+          },
+          "affix:範圍": {
+            "state": "normal"
+          },
+          "affix:冷卻": {
+            "state": "normal"
+          },
+          "affix:持續": {
+            "state": "normal"
+          },
+          "affix:目標": {
+            "state": "normal"
+          },
+          "affix:發數": {
+            "state": "normal"
+          },
+          "affix:連鎖": {
+            "state": "normal"
+          },
+          "affix:貫穿": {
+            "state": "normal"
+          },
+          "affix:射程": {
+            "state": "normal"
+          },
+          "affix:攻擊距離": {
+            "state": "normal"
+          },
+          "affix:衝刺": {
+            "state": "normal"
+          },
+          "affix:鬥氣範圍": {
+            "state": "normal"
+          },
+          "affix:鬥氣球": {
+            "state": "normal"
+          },
+          "affix:召喚數": {
+            "state": "normal"
+          },
+          "affix:反彈": {
+            "state": "normal"
+          },
+          "active:3111005": {
+            "state": "ignore"
+          },
+          "active:3101005": {
+            "state": "ignore"
+          },
+          "active:3111004": {
+            "state": "ignore"
+          },
+          "active:3111006": {
+            "state": "ignore"
+          },
+          "active:3121004": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3121004:wind": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:bowmaster:3121004:wind:homing": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:bowmaster:3121004:root": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:bowmaster:3121004:root:tower": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:bowmaster:3111005:blaze": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111005:blaze:sea": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111005:blaze:rebirth": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111005:eye": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111005:eye:mark": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111005:eye:twin": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:chain": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:chain:double": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:chain:shard": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:trap": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:trap:burn": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:powder": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:powder:spread": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3101005:powder:depot": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:storm": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:storm:pour": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:storm:curtain": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:storm:comet": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:heart": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:heart:pierce": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111004:heart:field": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:gale": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:gale:six": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:gale:chase": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:shadow": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:shadow:twin": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:shadow:burst": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:bounce": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:bounce:meteor": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3111006:bounce:refund": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3121004:wind:fast": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3121004:god": {
+            "state": "ignore"
+          },
+          "talent:bowmaster:3121004:god:fan": {
+            "state": "ignore"
+          },
+          "talent:bowmaster:3121004:god:ring": {
+            "state": "normal"
+          },
+          "talent:bowmaster:3121004:root:eagle": {
+            "state": "normal"
+          }
+        },
+        "ruleOrder": [
+          "talent:bowmaster:3121004:root:tower",
+          "talent:bowmaster:3121004:wind",
+          "talent:bowmaster:3121004:root",
+          "talent:bowmaster:3121004:wind:homing",
+          "affix:傷害",
+          "talent:bowmaster:3111005:blaze",
+          "talent:bowmaster:3111005:blaze:sea",
+          "talent:bowmaster:3111005:blaze:rebirth",
+          "talent:bowmaster:3111005:eye",
+          "talent:bowmaster:3111005:eye:mark",
+          "talent:bowmaster:3111005:eye:twin",
+          "talent:bowmaster:3101005:chain",
+          "talent:bowmaster:3101005:chain:double",
+          "talent:bowmaster:3101005:chain:shard",
+          "talent:bowmaster:3101005:trap",
+          "talent:bowmaster:3101005:trap:burn",
+          "talent:bowmaster:3101005:powder",
+          "talent:bowmaster:3101005:powder:spread",
+          "talent:bowmaster:3101005:powder:depot",
+          "talent:bowmaster:3111004:storm",
+          "talent:bowmaster:3111004:storm:pour",
+          "talent:bowmaster:3111004:storm:curtain",
+          "talent:bowmaster:3111004:storm:comet",
+          "talent:bowmaster:3111004:heart",
+          "talent:bowmaster:3111004:heart:pierce",
+          "talent:bowmaster:3111004:heart:field",
+          "talent:bowmaster:3111006:gale",
+          "talent:bowmaster:3111006:gale:six",
+          "talent:bowmaster:3111006:gale:chase",
+          "talent:bowmaster:3111006:shadow",
+          "talent:bowmaster:3111006:shadow:twin",
+          "talent:bowmaster:3111006:shadow:burst",
+          "talent:bowmaster:3111006:bounce",
+          "talent:bowmaster:3111006:bounce:meteor",
+          "talent:bowmaster:3111006:bounce:refund",
+          "talent:bowmaster:3121004:wind:fast",
+          "talent:bowmaster:3121004:god:ring",
+          "talent:bowmaster:3121004:root:eagle",
+          "affix:射程",
+          "affix:範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
+          "affix:連鎖",
+          "affix:持續",
+          "affix:冷卻",
+          "affix:目標",
+          "affix:發數",
+          "affix:貫穿",
+          "affix:攻擊距離",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "active:3121004",
+          "talent:bowmaster:3121004:god",
+          "talent:bowmaster:3121004:god:fan",
+          "active:3111006",
+          "active:3111004",
+          "active:3111005",
+          "active:3101005"
+        ]
+      },
+      "paladin": {
+        "jobName": "聖騎士",
+        "updatedAt": "",
+        "tierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "fallbackMode": "passive-first",
+        "useBanishOnIgnore": true,
+        "useRerollOnMiss": true,
+        "showLockedTalents": false,
+        "forcePickMinRarity": "off",
+        "autoDodgeBoss": true,
+        "dodgeSkillId": "auto",
+        "rules": {
+          "affix:傷害": {
+            "state": "normal"
+          },
+          "affix:範圍": {
+            "state": "normal"
+          },
+          "affix:冷卻": {
+            "state": "normal"
+          },
+          "affix:持續": {
+            "state": "normal"
+          },
+          "affix:目標": {
+            "state": "normal"
+          },
+          "affix:發數": {
+            "state": "normal"
+          },
+          "affix:連鎖": {
+            "state": "normal"
+          },
+          "affix:貫穿": {
+            "state": "normal"
+          },
+          "affix:射程": {
+            "state": "normal"
+          },
+          "affix:攻擊距離": {
+            "state": "normal"
+          },
+          "affix:衝刺": {
+            "state": "normal"
+          },
+          "affix:鬥氣範圍": {
+            "state": "normal"
+          },
+          "affix:鬥氣球": {
+            "state": "normal"
+          },
+          "affix:召喚數": {
+            "state": "normal"
+          },
+          "affix:反彈": {
+            "state": "normal"
+          },
+          "active:1221009": {
+            "state": "normal"
+          },
+          "active:1211002": {
+            "state": "normal"
+          },
+          "active:1201006": {
+            "state": "normal"
+          },
+          "active:1221002": {
+            "state": "normal"
+          },
+          "active:1221011": {
+            "state": "normal"
+          }
+        },
+        "ruleOrder": [
+          "affix:傷害",
+          "affix:範圍",
+          "affix:冷卻",
+          "affix:持續",
+          "affix:目標",
+          "affix:發數",
+          "affix:連鎖",
+          "affix:貫穿",
+          "affix:射程",
+          "affix:攻擊距離",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
+          "active:1221009",
+          "active:1211002",
+          "active:1201006",
+          "active:1221002",
+          "active:1221011"
+        ]
+      },
+      "hero": {
+        "jobName": "英雄",
+        "updatedAt": "2026-12-14T16:12:11.835Z",
+        "tierOrder": [
+          "talent",
+          "skill",
+          "affix"
+        ],
+        "fallbackMode": "passive-first",
+        "useBanishOnIgnore": true,
+        "useRerollOnMiss": true,
+        "showLockedTalents": false,
+        "forcePickMinRarity": "off",
+        "autoDodgeBoss": true,
+        "dodgeSkillId": "auto",
+        "rules": {
+          "affix:傷害": {
+            "state": "normal"
+          },
+          "affix:範圍": {
+            "state": "normal"
+          },
+          "affix:冷卻": {
+            "state": "prefer"
+          },
+          "affix:持續": {
+            "state": "normal"
+          },
+          "affix:目標": {
+            "state": "normal"
+          },
+          "affix:發數": {
+            "state": "normal"
+          },
+          "affix:連鎖": {
+            "state": "normal"
+          },
+          "affix:貫穿": {
+            "state": "normal"
+          },
+          "affix:射程": {
+            "state": "normal"
+          },
+          "affix:攻擊距離": {
+            "state": "normal"
+          },
+          "affix:衝刺": {
+            "state": "normal"
+          },
+          "affix:鬥氣範圍": {
+            "state": "normal"
+          },
+          "affix:鬥氣球": {
+            "state": "normal"
+          },
+          "affix:召喚數": {
+            "state": "normal"
+          },
+          "affix:反彈": {
+            "state": "normal"
+          },
+          "active:1121008": {
+            "state": "ignore"
+          },
+          "active:1111008": {
+            "state": "prefer"
+          },
+          "active:1121006": {
+            "state": "ignore"
+          },
+          "active:1120003": {
+            "state": "normal"
+          },
+          "active:1101007": {
+            "state": "ignore"
+          },
+          "talent:tmwhi2mv7792": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:tmwhi581o9fq": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:tmwhia6d1bx": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:tmwhibk1ydzw": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:tmwhiwbwaees": {
+            "state": "prefer",
+            "onlyOnce": true
+          },
+          "talent:tmwhix0abfw4": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:tpd_hero_023": {
+            "state": "prefer",
+            "onlyOnce": false
+          },
+          "talent:tpd_hero_029": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:tpd_hero_036": {
+            "state": "normal",
+            "onlyOnce": true
+          },
+          "talent:tpd_hero_038": {
+            "state": "prefer",
+            "onlyOnce": false
+          }
+        },
+        "ruleOrder": [
+          "affix:冷卻",
+          "talent:tmwhi2mv7792",
+          "talent:tmwhi581o9fq",
+          "talent:tpd_hero_023",
+          "talent:tmwhiwbwaees",
+          "talent:tpd_hero_038",
+          "talent:tmwhix0abfw4",
+          "active:1111008",
+          "talent:tmwhia6d1bx",
+          "talent:tmwhibk1ydzw",
+          "talent:tpd_hero_029",
+          "talent:tpd_hero_036",
+          "active:1120003",
+          "affix:傷害",
+          "affix:範圍",
+          "affix:持續",
+          "affix:目標",
+          "affix:發數",
+          "affix:連鎖",
+          "affix:貫穿",
+          "affix:射程",
+          "affix:攻擊距離",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
+          "active:1121006",
+          "active:1121008",
+          "active:1101007"
         ]
       }
     },
     "rules": {
-      "talent:tpd_bishop_008": {
-        "state": "normal"
+      "talent:shadower:4201005:wheel": {
+        "state": "prefer"
       },
-      "talent:tpd_bishop_009": {
-        "state": "normal"
+      "talent:shadower:4201005:wheel:speed": {
+        "state": "prefer"
       },
-      "talent:tpd_bishop_020": {
+      "talent:shadower:4201005:burst": {
+        "state": "prefer"
+      },
+      "talent:shadower:4201005:burst:judge": {
+        "state": "prefer"
+      },
+      "talent:shadower:4211006:thief": {
+        "state": "ignore"
+      },
+      "talent:shadower:4221001:shade": {
         "state": "normal",
         "onlyOnce": true
       },
-      "talent:tpd_bishop_021": {
+      "talent:shadower:4221001:shade:spirit": {
         "state": "normal"
       },
-      "talent:tpd_bishop_022": {
-        "state": "normal"
+      "talent:shadower:4221001:blood": {
+        "state": "ignore"
       },
-      "talent:tpd_bishop_011": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_012": {
-        "state": "normal",
-        "onlyOnce": false
-      },
-      "talent:tpd_bishop_033": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_035": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_036": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_038": {
-        "state": "normal"
+      "talent:shadower:4221001:blood:feast": {
+        "state": "ignore"
       },
       "affix:傷害": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:範圍": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:冷卻": {
-        "state": "normal"
+        "state": "prefer"
       },
       "affix:持續": {
         "state": "ignore"
@@ -1578,8 +2579,7 @@
         "state": "ignore"
       },
       "affix:發數": {
-        "state": "prefer",
-        "targetSkill": "神聖之箭"
+        "state": "ignore"
       },
       "affix:連鎖": {
         "state": "ignore"
@@ -1608,195 +2608,171 @@
       "affix:反彈": {
         "state": "ignore"
       },
-      "active:2001004": {
+      "active:4211002": {
         "state": "ignore"
       },
-      "active:2311004": {
+      "active:4201005": {
+        "state": "normal"
+      },
+      "active:4211006": {
         "state": "ignore"
       },
-      "active:2301005": {
-        "state": "prefer"
-      },
-      "active:2301002": {
-        "state": "normal"
-      },
-      "active:2321008": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_001": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_002": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_003": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_004": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_005": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_006": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_007": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_010": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_026": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_027": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_028": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_029": {
-        "state": "normal"
-      },
-      "talent:tpd_bishop_030": {
+      "active:4221001": {
         "state": "normal",
-        "onlyOnce": true
+        "onlyOnce": false,
+        "skillAffix": "cd",
+        "skillAffixEnabled": true
       },
-      "talent:tpd_bishop_031": {
+      "active:4221007": {
+        "state": "ignore"
+      },
+      "talent:shadower:4211002:chain": {
         "state": "normal"
       },
-      "talent:tpd_bishop_032": {
+      "talent:shadower:4211002:chain:wind": {
         "state": "normal"
       },
-      "talent:tpd_bishop_017": {
+      "talent:shadower:4211002:chain:back": {
         "state": "normal"
       },
-      "talent:tpd_bishop_018": {
+      "talent:shadower:4211002:fall": {
         "state": "normal"
       },
-      "talent:tpd_bishop_019": {
+      "talent:shadower:4211002:fall:stun": {
         "state": "normal"
       },
-      "talent:tpd_bishop_023": {
+      "talent:shadower:4211002:fall:burst": {
         "state": "normal"
       },
-      "talent:tpd_bishop_024": {
+      "talent:shadower:4201005:wheel:wave": {
         "state": "normal"
       },
-      "talent:tpd_bishop_025": {
+      "talent:shadower:4201005:burst:meteor": {
         "state": "normal"
       },
-      "talent:tpd_bishop_013": {
+      "talent:shadower:4211006:thief:art": {
+        "state": "ignore"
+      },
+      "talent:shadower:4211006:thief:stun": {
         "state": "normal"
       },
-      "talent:tpd_bishop_014": {
+      "talent:shadower:4211006:missile": {
         "state": "normal"
       },
-      "talent:tpd_bishop_015": {
+      "talent:shadower:4211006:missile:cloud": {
         "state": "normal"
       },
-      "talent:tpd_bishop_016": {
+      "talent:shadower:4211006:missile:giant": {
         "state": "normal"
       },
-      "talent:tpd_bishop_034": {
+      "talent:shadower:4221001:shade:chain": {
         "state": "normal"
       },
-      "talent:tpd_bishop_037": {
+      "talent:shadower:4221001:blood:mark": {
+        "state": "normal"
+      },
+      "talent:shadower:4221007:stun": {
+        "state": "normal"
+      },
+      "talent:shadower:4221007:stun:back": {
+        "state": "normal"
+      },
+      "talent:shadower:4221007:stun:push": {
+        "state": "normal"
+      },
+      "talent:shadower:4221007:charge": {
+        "state": "ignore"
+      },
+      "talent:shadower:4221007:charge:tower": {
+        "state": "ignore"
+      },
+      "talent:shadower:4221007:charge:cycle": {
         "state": "normal"
       }
     },
     "ruleOrder": [
-      "active:2301005",
-      "affix:發數",
-      "active:2321008",
-      "active:2301002",
+      "talent:shadower:4201005:wheel",
+      "talent:shadower:4201005:wheel:speed",
+      "talent:shadower:4201005:burst",
+      "talent:shadower:4201005:burst:judge",
       "affix:冷卻",
-      "talent:tpd_bishop_020",
-      "talent:tpd_bishop_030",
-      "talent:tpd_bishop_012",
-      "talent:tpd_bishop_008",
-      "talent:tpd_bishop_009",
-      "talent:tpd_bishop_021",
-      "talent:tpd_bishop_022",
-      "talent:tpd_bishop_011",
-      "talent:tpd_bishop_033",
-      "talent:tpd_bishop_035",
-      "talent:tpd_bishop_036",
-      "talent:tpd_bishop_038",
-      "talent:tpd_bishop_001",
-      "talent:tpd_bishop_002",
-      "talent:tpd_bishop_003",
-      "talent:tpd_bishop_004",
-      "talent:tpd_bishop_005",
-      "talent:tpd_bishop_006",
-      "talent:tpd_bishop_007",
-      "talent:tpd_bishop_010",
-      "talent:tpd_bishop_026",
-      "talent:tpd_bishop_027",
-      "talent:tpd_bishop_028",
-      "talent:tpd_bishop_029",
-      "talent:tpd_bishop_031",
-      "talent:tpd_bishop_032",
-      "talent:tpd_bishop_017",
-      "talent:tpd_bishop_018",
-      "talent:tpd_bishop_019",
-      "talent:tpd_bishop_023",
-      "talent:tpd_bishop_024",
-      "talent:tpd_bishop_025",
-      "talent:tpd_bishop_013",
-      "talent:tpd_bishop_014",
-      "talent:tpd_bishop_015",
-      "talent:tpd_bishop_016",
-      "talent:tpd_bishop_034",
-      "talent:tpd_bishop_037",
-      "active:2311004",
-      "active:2001004",
-      "affix:連鎖",
-      "affix:貫穿",
-      "affix:射程",
-      "affix:衝刺",
-      "affix:攻擊距離",
-      "affix:鬥氣範圍",
+      "talent:shadower:4221001:shade:spirit",
+      "talent:shadower:4221001:shade",
+      "talent:shadower:4211002:chain",
+      "talent:shadower:4211002:chain:wind",
+      "talent:shadower:4211002:chain:back",
+      "talent:shadower:4211002:fall",
+      "talent:shadower:4211002:fall:stun",
+      "talent:shadower:4211002:fall:burst",
+      "talent:shadower:4201005:wheel:wave",
+      "talent:shadower:4201005:burst:meteor",
+      "talent:shadower:4211006:thief:stun",
+      "talent:shadower:4211006:missile",
+      "talent:shadower:4211006:missile:cloud",
+      "talent:shadower:4211006:missile:giant",
+      "talent:shadower:4221001:shade:chain",
+      "talent:shadower:4221001:blood:mark",
+      "talent:shadower:4221007:stun",
+      "talent:shadower:4221007:stun:back",
+      "talent:shadower:4221007:stun:push",
+      "talent:shadower:4221007:charge:cycle",
+      "affix:範圍",
+      "affix:傷害",
+      "active:4201005",
+      "active:4221001",
+      "talent:shadower:4221007:charge:tower",
+      "talent:shadower:4221007:charge",
+      "talent:shadower:4221001:blood:feast",
+      "talent:shadower:4221001:blood",
+      "talent:shadower:4211006:thief:art",
+      "talent:shadower:4211006:thief",
       "affix:反彈",
       "affix:召喚數",
       "affix:鬥氣球",
-      "affix:傷害",
+      "affix:鬥氣範圍",
+      "affix:衝刺",
+      "affix:攻擊距離",
+      "affix:射程",
+      "affix:貫穿",
+      "affix:連鎖",
+      "affix:發數",
       "affix:目標",
-      "affix:範圍",
-      "affix:持續"
+      "affix:持續",
+      "active:4221007",
+      "active:4211006",
+      "active:4211002"
     ],
     "buffOverwriteMode": "protect-rank",
     "buffFallback": "random",
     "buffRules": {
-      "攻擊藥水": "ignore",
-      "速度藥水": "ignore",
-      "敏捷藥水": "ignore",
+      "攻擊藥水": "normal",
+      "速度藥水": "normal",
+      "敏捷藥水": "normal",
       "尋寶藥水": "prefer",
-      "攻擊藥丸": "ignore",
-      "速度藥丸": "ignore",
-      "敏捷藥丸": "ignore",
+      "攻擊藥丸": "normal",
+      "速度藥丸": "normal",
+      "敏捷藥丸": "normal",
       "尋寶藥丸": "prefer",
-      "章魚燒": "ignore",
-      "炒泡麵": "ignore",
-      "彩虹糖": "ignore",
-      "汽水": "ignore",
+      "章魚燒": "normal",
+      "炒泡麵": "normal",
+      "彩虹糖": "normal",
+      "汽水": "normal",
       "妖精的蜂蜜": "prefer"
     },
     "buffOrder": [
       "尋寶藥水",
       "尋寶藥丸",
       "妖精的蜂蜜",
-      "攻擊藥水",
-      "速度藥水",
-      "敏捷藥水",
       "攻擊藥丸",
-      "速度藥丸",
-      "敏捷藥丸",
       "章魚燒",
-      "炒泡麵",
+      "攻擊藥水",
+      "速度藥丸",
       "彩虹糖",
-      "汽水"
+      "速度藥水",
+      "汽水",
+      "敏捷藥丸",
+      "敏捷藥水",
+      "炒泡麵"
     ],
     "pauseReturnOnHuman": true,
     "humanReturnDelaySec": 5,
@@ -1835,1932 +2811,72 @@
     "magnetMinDrops": 10,
     "magnetMaxHp": 40,
     "pickPotionEnabled": true,
-    "potionMaxHp": 55,
+    "potionMaxHp": 70,
     "pickExpEnabled": true,
-    "expMinCount": 1,
+    "expMinCount": 100,
     "humanize": true,
-    "commissionSectionOpen": false,
+    "commissionSectionOpen": true,
     "commissionAutoLock": true,
     "commissionAutoUnlock": true,
     "commissionAutoSubmit": true,
     "customLockRules": [
       {
-        "key": "name:神話耳環復原第4階段",
+        "key": "name:初境達人",
         "mode": "name",
-        "id": "1032209",
-        "name": "神話耳環復原第4階段",
+        "id": "1142163",
+        "name": "初境達人",
+        "lv": 0,
+        "itemKind": "equip",
         "minTier": 3,
         "enabled": true
       },
       {
-        "key": "name:殘暴炎魔頭盔3",
+        "key": "name:獨眼巨人眼 : 進化 III",
         "mode": "name",
-        "id": "1002430",
-        "name": "殘暴炎魔頭盔3",
+        "id": "1022192",
+        "name": "獨眼巨人眼 : 進化 III",
+        "lv": 0,
+        "itemKind": "equip",
+        "minTier": 3,
+        "enabled": true
+      },
+      {
+        "key": "name:覺醒戒指",
+        "mode": "name",
+        "id": "1114318",
+        "name": "覺醒戒指",
+        "lv": 0,
+        "itemKind": "equip",
         "minTier": 4,
+        "enabled": true
+      },
+      {
+        "key": "id:1032209",
+        "mode": "id",
+        "id": "1032209",
+        "name": "神話耳環復原第4階段",
+        "lv": 90,
+        "itemKind": "equip",
+        "minTier": 0,
         "enabled": true
       }
     ],
-    "customLockMode": "name",
-    "customLockMinTier": 3,
-    "expAutoProbe": false,
-    "expProbeScope": "top-3-maps",
-    "expIgnoredMapIds": [],
-    "expMinDiffIdx": 0,
-    "expProbeLockedKey": "",
-    "expProbeMinWins": 1,
-    "expSectionOpen": false,
+    "customLockMode": "id",
+    "customLockMinTier": 0,
+    "battleHistoryEnabled": true,
     "collapsed": false,
     "ruleTab": "all",
-    "ruleSearch": "",
     "buffTab": "all",
-    "buffSearch": "",
-    "showPassword": false,
-    "fpSmartBuild": false,
-    "coopBossLoop": false
-  },
-  "profiles": {
-    "default": {
-      "job4": "bishop",
-      "updatedAt": "2026-12-12T04:35:20.065Z",
-      "cfg": {
-        "mapIndex": "6",
-        "diffIndex": "3",
-        "pollMs": 380,
-        "alwaysCheckBag": true,
-        "minFreeSlots": 239,
-        "sellTiers": [
-          0,
-          1,
-          2,
-          3
-        ],
-        "bulkJobFilter": "all",
-        "bulkMinLv": 0,
-        "bulkMaxLv": 0,
-        "tierSellRules": {
-          "0": {
-            "enabled": true,
-            "minLv": 0,
-            "maxLv": 0
-          },
-          "1": {
-            "enabled": true,
-            "minLv": 0,
-            "maxLv": 0
-          },
-          "2": {
-            "enabled": true,
-            "minLv": 0,
-            "maxLv": 0
-          },
-          "3": {
-            "enabled": true,
-            "minLv": 0,
-            "maxLv": 0
-          },
-          "4": {
-            "enabled": false,
-            "minLv": 0,
-            "maxLv": 0
-          }
-        },
-        "bulkKeepAffix": false,
-        "tierOrder": [
-          "skill",
-          "affix",
-          "talent"
-        ],
-        "fallbackMode": "passive-first",
-        "useBanishOnIgnore": true,
-        "useRerollOnMiss": true,
-        "showLockedTalents": false,
-        "forcePickMinRarity": "3",
-        "selectedRuleJob": "bishop",
-        "jobRules": {
-          "shadower": {
-            "jobName": "暗影神偷",
-            "tierOrder": [
-              "talent",
-              "skill",
-              "affix"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "3",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "4221001",
-            "rules": {
-              "talent:shadower:4201005:wheel": {
-                "state": "normal"
-              },
-              "talent:shadower:4201005:wheel:speed": {
-                "state": "normal"
-              },
-              "talent:shadower:4201005:burst": {
-                "state": "normal"
-              },
-              "talent:shadower:4201005:burst:judge": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:thief": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:shade": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:shade:spirit": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:blood": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:blood:feast": {
-                "state": "normal"
-              },
-              "affix:傷害": {
-                "state": "normal"
-              },
-              "affix:範圍": {
-                "state": "normal"
-              },
-              "affix:冷卻": {
-                "state": "prefer"
-              },
-              "affix:持續": {
-                "state": "ignore"
-              },
-              "affix:目標": {
-                "state": "ignore"
-              },
-              "affix:發數": {
-                "state": "ignore"
-              },
-              "affix:連鎖": {
-                "state": "ignore"
-              },
-              "affix:貫穿": {
-                "state": "ignore"
-              },
-              "affix:射程": {
-                "state": "ignore"
-              },
-              "affix:攻擊距離": {
-                "state": "ignore"
-              },
-              "affix:衝刺": {
-                "state": "ignore"
-              },
-              "affix:鬥氣範圍": {
-                "state": "ignore"
-              },
-              "affix:鬥氣球": {
-                "state": "ignore"
-              },
-              "affix:召喚數": {
-                "state": "ignore"
-              },
-              "affix:反彈": {
-                "state": "ignore"
-              },
-              "active:4211002": {
-                "state": "ignore"
-              },
-              "active:4201005": {
-                "state": "prefer"
-              },
-              "active:4211006": {
-                "state": "normal"
-              },
-              "active:4221001": {
-                "state": "normal"
-              },
-              "active:4221007": {
-                "state": "ignore"
-              },
-              "talent:shadower:4211002:chain": {
-                "state": "normal"
-              },
-              "talent:shadower:4211002:chain:wind": {
-                "state": "normal"
-              },
-              "talent:shadower:4211002:chain:back": {
-                "state": "normal"
-              },
-              "talent:shadower:4211002:fall": {
-                "state": "normal"
-              },
-              "talent:shadower:4211002:fall:stun": {
-                "state": "normal"
-              },
-              "talent:shadower:4211002:fall:burst": {
-                "state": "normal"
-              },
-              "talent:shadower:4201005:wheel:wave": {
-                "state": "normal"
-              },
-              "talent:shadower:4201005:burst:meteor": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:thief:art": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:thief:stun": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:missile": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:missile:cloud": {
-                "state": "normal"
-              },
-              "talent:shadower:4211006:missile:giant": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:shade:chain": {
-                "state": "normal"
-              },
-              "talent:shadower:4221001:blood:mark": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:stun": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:stun:back": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:stun:push": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:charge": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:charge:tower": {
-                "state": "normal"
-              },
-              "talent:shadower:4221007:charge:cycle": {
-                "state": "normal"
-              }
-            },
-            "ruleOrder": [
-              "active:4201005",
-              "affix:冷卻",
-              "talent:shadower:4201005:wheel",
-              "talent:shadower:4201005:wheel:speed",
-              "talent:shadower:4201005:burst",
-              "talent:shadower:4201005:burst:judge",
-              "talent:shadower:4211002:chain",
-              "talent:shadower:4211002:chain:wind",
-              "talent:shadower:4211002:chain:back",
-              "talent:shadower:4211002:fall",
-              "talent:shadower:4211002:fall:stun",
-              "talent:shadower:4211002:fall:burst",
-              "talent:shadower:4201005:wheel:wave",
-              "talent:shadower:4201005:burst:meteor",
-              "talent:shadower:4211006:thief",
-              "talent:shadower:4211006:thief:art",
-              "talent:shadower:4211006:thief:stun",
-              "talent:shadower:4211006:missile",
-              "talent:shadower:4211006:missile:cloud",
-              "talent:shadower:4211006:missile:giant",
-              "talent:shadower:4221001:shade",
-              "talent:shadower:4221001:shade:spirit",
-              "talent:shadower:4221001:shade:chain",
-              "talent:shadower:4221001:blood",
-              "talent:shadower:4221001:blood:feast",
-              "talent:shadower:4221001:blood:mark",
-              "talent:shadower:4221007:stun",
-              "talent:shadower:4221007:stun:back",
-              "talent:shadower:4221007:stun:push",
-              "talent:shadower:4221007:charge",
-              "talent:shadower:4221007:charge:tower",
-              "talent:shadower:4221007:charge:cycle",
-              "active:4221001",
-              "active:4211006",
-              "affix:傷害",
-              "affix:範圍",
-              "active:4211002",
-              "active:4221007",
-              "affix:反彈",
-              "affix:召喚數",
-              "affix:鬥氣球",
-              "affix:鬥氣範圍",
-              "affix:衝刺",
-              "affix:攻擊距離",
-              "affix:射程",
-              "affix:貫穿",
-              "affix:連鎖",
-              "affix:發數",
-              "affix:目標",
-              "affix:持續"
-            ]
-          },
-          "bishop": {
-            "jobName": "主教",
-            "tierOrder": [
-              "skill",
-              "affix",
-              "talent"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "3",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "2301005",
-            "rules": {
-              "talent:tpd_bishop_008": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_009": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_020": {
-                "state": "normal",
-                "onlyOnce": true
-              },
-              "talent:tpd_bishop_021": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_022": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_011": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_012": {
-                "state": "normal",
-                "onlyOnce": false
-              },
-              "talent:tpd_bishop_033": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_035": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_036": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_038": {
-                "state": "normal"
-              },
-              "affix:傷害": {
-                "state": "ignore"
-              },
-              "affix:範圍": {
-                "state": "ignore"
-              },
-              "affix:冷卻": {
-                "state": "normal"
-              },
-              "affix:持續": {
-                "state": "ignore"
-              },
-              "affix:目標": {
-                "state": "ignore"
-              },
-              "affix:發數": {
-                "state": "prefer",
-                "targetSkill": "神聖之箭"
-              },
-              "affix:連鎖": {
-                "state": "ignore"
-              },
-              "affix:貫穿": {
-                "state": "ignore"
-              },
-              "affix:射程": {
-                "state": "ignore"
-              },
-              "affix:攻擊距離": {
-                "state": "ignore"
-              },
-              "affix:衝刺": {
-                "state": "ignore"
-              },
-              "affix:鬥氣範圍": {
-                "state": "ignore"
-              },
-              "affix:鬥氣球": {
-                "state": "ignore"
-              },
-              "affix:召喚數": {
-                "state": "ignore"
-              },
-              "affix:反彈": {
-                "state": "ignore"
-              },
-              "active:2001004": {
-                "state": "ignore"
-              },
-              "active:2311004": {
-                "state": "ignore"
-              },
-              "active:2301005": {
-                "state": "prefer"
-              },
-              "active:2301002": {
-                "state": "normal"
-              },
-              "active:2321008": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_001": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_002": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_003": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_004": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_005": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_006": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_007": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_010": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_026": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_027": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_028": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_029": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_030": {
-                "state": "normal",
-                "onlyOnce": true
-              },
-              "talent:tpd_bishop_031": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_032": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_017": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_018": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_019": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_023": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_024": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_025": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_013": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_014": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_015": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_016": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_034": {
-                "state": "normal"
-              },
-              "talent:tpd_bishop_037": {
-                "state": "normal"
-              }
-            },
-            "ruleOrder": [
-              "active:2301005",
-              "affix:發數",
-              "active:2321008",
-              "active:2301002",
-              "affix:冷卻",
-              "talent:tpd_bishop_020",
-              "talent:tpd_bishop_030",
-              "talent:tpd_bishop_012",
-              "talent:tpd_bishop_008",
-              "talent:tpd_bishop_009",
-              "talent:tpd_bishop_021",
-              "talent:tpd_bishop_022",
-              "talent:tpd_bishop_011",
-              "talent:tpd_bishop_033",
-              "talent:tpd_bishop_035",
-              "talent:tpd_bishop_036",
-              "talent:tpd_bishop_038",
-              "talent:tpd_bishop_001",
-              "talent:tpd_bishop_002",
-              "talent:tpd_bishop_003",
-              "talent:tpd_bishop_004",
-              "talent:tpd_bishop_005",
-              "talent:tpd_bishop_006",
-              "talent:tpd_bishop_007",
-              "talent:tpd_bishop_010",
-              "talent:tpd_bishop_026",
-              "talent:tpd_bishop_027",
-              "talent:tpd_bishop_028",
-              "talent:tpd_bishop_029",
-              "talent:tpd_bishop_031",
-              "talent:tpd_bishop_032",
-              "talent:tpd_bishop_017",
-              "talent:tpd_bishop_018",
-              "talent:tpd_bishop_019",
-              "talent:tpd_bishop_023",
-              "talent:tpd_bishop_024",
-              "talent:tpd_bishop_025",
-              "talent:tpd_bishop_013",
-              "talent:tpd_bishop_014",
-              "talent:tpd_bishop_015",
-              "talent:tpd_bishop_016",
-              "talent:tpd_bishop_034",
-              "talent:tpd_bishop_037",
-              "active:2311004",
-              "active:2001004",
-              "affix:連鎖",
-              "affix:貫穿",
-              "affix:射程",
-              "affix:衝刺",
-              "affix:攻擊距離",
-              "affix:鬥氣範圍",
-              "affix:反彈",
-              "affix:召喚數",
-              "affix:鬥氣球",
-              "affix:傷害",
-              "affix:目標",
-              "affix:範圍",
-              "affix:持續"
-            ]
-          },
-          "fp": {
-            "jobName": "火毒",
-            "tierOrder": [
-              "skill",
-              "talent",
-              "affix"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "off",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "basic",
-            "rules": {
-              "talent:tmwijj3pb1c2": {
-                "state": "normal"
-              },
-              "talent:tmwijjicu2ks": {
-                "state": "prefer"
-              },
-              "talent:tmwijjm183dk": {
-                "state": "prefer"
-              },
-              "talent:tmwijr2516vq": {
-                "state": "normal"
-              },
-              "talent:tmwijs07y7nh": {
-                "state": "normal"
-              },
-              "talent:tmwijtk8k9ph": {
-                "state": "normal"
-              },
-              "talent:tmwik0lj9bg": {
-                "state": "normal"
-              },
-              "talent:tmwikmt26lug": {
-                "state": "prefer"
-              },
-              "talent:tmwiknmk2n33": {
-                "state": "normal"
-              },
-              "talent:tmwikr8y3oz8": {
-                "state": "prefer"
-              },
-              "talent:tmwiksk9fp78": {
-                "state": "normal"
-              },
-              "talent:tmwikwnn6qb9": {
-                "state": "ignore"
-              },
-              "talent:tmwiky6npryr": {
-                "state": "prefer"
-              },
-              "talent:tmwikyniosvf": {
-                "state": "prefer"
-              },
-              "talent:tmwikz9spt5t": {
-                "state": "prefer"
-              },
-              "talent:tmwil06r3ulr": {
-                "state": "prefer"
-              },
-              "talent:tmwil0xumv2a": {
-                "state": "ignore"
-              },
-              "talent:tmwil19o0wwc": {
-                "state": "ignore"
-              },
-              "talent:tmwil1c9txum": {
-                "state": "ignore"
-              },
-              "talent:tmwil4gk5105g": {
-                "state": "ignore"
-              },
-              "talent:tmwil6ezw11dx": {
-                "state": "ignore"
-              },
-              "talent:tmwilaaog12ob": {
-                "state": "normal"
-              },
-              "talent:tmwildc0813hr": {
-                "state": "normal"
-              },
-              "talent:tmwildpv2144o": {
-                "state": "normal"
-              },
-              "talent:tmwilf71n15uw": {
-                "state": "normal"
-              },
-              "talent:tmwilfme316qq": {
-                "state": "normal"
-              },
-              "talent:tmwilga7j17cm": {
-                "state": "normal"
-              },
-              "talent:tmwilgq1e18z3": {
-                "state": "normal"
-              },
-              "talent:tmwilh6l819au": {
-                "state": "normal"
-              },
-              "talent:tmwiljqgz1a41": {
-                "state": "normal"
-              },
-              "talent:tmwilq8ib1cw": {
-                "state": "normal"
-              },
-              "talent:tmwilrukb1dgi": {
-                "state": "normal"
-              },
-              "talent:tmwilwz3p1fwl": {
-                "state": "normal"
-              },
-              "talent:tmwilxk6x1gk1": {
-                "state": "normal"
-              },
-              "talent:tmwilyfhp1i2z": {
-                "state": "normal"
-              },
-              "talent:tmwilyvxo1jio": {
-                "state": "normal"
-              },
-              "talent:tmwilyyod1k2e": {
-                "state": "normal"
-              },
-              "talent:tmwim1lyc1le6": {
-                "state": "normal"
-              },
-              "talent:tmwim22v91m2a": {
-                "state": "normal"
-              },
-              "talent:tmwim2rq41nxy": {
-                "state": "normal"
-              },
-              "talent:tmwim3kcy1ptb": {
-                "state": "normal"
-              },
-              "talent:tmwim5wkw1q26": {
-                "state": "normal"
-              },
-              "talent:tmwim7o6p1rq1": {
-                "state": "normal"
-              },
-              "talent:tfill_001": {
-                "state": "normal"
-              },
-              "talent:tfill_002": {
-                "state": "normal"
-              },
-              "talent:tfill_003": {
-                "state": "normal"
-              },
-              "talent:tfill_004": {
-                "state": "normal"
-              },
-              "talent:tfill_005": {
-                "state": "normal"
-              },
-              "talent:tfill_006": {
-                "state": "normal"
-              },
-              "affix:傷害": {
-                "state": "normal"
-              },
-              "affix:範圍": {
-                "state": "normal"
-              },
-              "affix:冷卻": {
-                "state": "prefer"
-              },
-              "affix:持續": {
-                "state": "normal"
-              },
-              "affix:目標": {
-                "state": "normal"
-              },
-              "affix:發數": {
-                "state": "prefer"
-              },
-              "affix:連鎖": {
-                "state": "normal"
-              },
-              "affix:貫穿": {
-                "state": "normal"
-              },
-              "affix:射程": {
-                "state": "normal"
-              },
-              "affix:攻擊距離": {
-                "state": "normal"
-              },
-              "affix:衝刺": {
-                "state": "normal"
-              },
-              "affix:鬥氣範圍": {
-                "state": "normal"
-              },
-              "affix:鬥氣球": {
-                "state": "normal"
-              },
-              "affix:召喚數": {
-                "state": "normal"
-              },
-              "affix:反彈": {
-                "state": "normal"
-              },
-              "active:2001005": {
-                "state": "ignore"
-              },
-              "active:2101005": {
-                "state": "prefer"
-              },
-              "active:2111002": {
-                "state": "ignore"
-              },
-              "active:2111003": {
-                "state": "ignore"
-              },
-              "active:2121007": {
-                "state": "ignore"
-              }
-            },
-            "ruleOrder": [
-              "active:2101005",
-              "talent:tmwikyniosvf",
-              "talent:tmwijjm183dk",
-              "talent:tmwikr8y3oz8",
-              "talent:tmwikz9spt5t",
-              "talent:tmwiky6npryr",
-              "talent:tmwil06r3ulr",
-              "talent:tmwijjicu2ks",
-              "talent:tmwikmt26lug",
-              "affix:發數",
-              "affix:冷卻",
-              "talent:tmwijj3pb1c2",
-              "talent:tmwijr2516vq",
-              "talent:tmwijs07y7nh",
-              "talent:tmwijtk8k9ph",
-              "talent:tmwik0lj9bg",
-              "talent:tmwiknmk2n33",
-              "talent:tmwiksk9fp78",
-              "talent:tmwilaaog12ob",
-              "talent:tmwildc0813hr",
-              "talent:tmwildpv2144o",
-              "talent:tmwilf71n15uw",
-              "talent:tmwilfme316qq",
-              "talent:tmwilga7j17cm",
-              "talent:tmwilgq1e18z3",
-              "talent:tmwilh6l819au",
-              "talent:tmwiljqgz1a41",
-              "talent:tmwilq8ib1cw",
-              "talent:tmwilrukb1dgi",
-              "talent:tmwilwz3p1fwl",
-              "talent:tmwilxk6x1gk1",
-              "talent:tmwilyfhp1i2z",
-              "talent:tmwilyvxo1jio",
-              "talent:tmwilyyod1k2e",
-              "talent:tmwim1lyc1le6",
-              "talent:tmwim22v91m2a",
-              "talent:tmwim2rq41nxy",
-              "talent:tmwim3kcy1ptb",
-              "talent:tmwim5wkw1q26",
-              "talent:tmwim7o6p1rq1",
-              "talent:tfill_001",
-              "talent:tfill_002",
-              "talent:tfill_003",
-              "talent:tfill_004",
-              "talent:tfill_005",
-              "talent:tfill_006",
-              "affix:射程",
-              "affix:攻擊距離",
-              "affix:傷害",
-              "affix:範圍",
-              "affix:持續",
-              "affix:目標",
-              "affix:連鎖",
-              "affix:貫穿",
-              "affix:衝刺",
-              "affix:鬥氣範圍",
-              "affix:鬥氣球",
-              "affix:召喚數",
-              "affix:反彈",
-              "active:2001005",
-              "active:2121007",
-              "active:2111003",
-              "active:2111002",
-              "talent:tmwikwnn6qb9",
-              "talent:tmwil0xumv2a",
-              "talent:tmwil19o0wwc",
-              "talent:tmwil1c9txum",
-              "talent:tmwil4gk5105g",
-              "talent:tmwil6ezw11dx"
-            ]
-          },
-          "marksman": {
-            "jobName": "神射手",
-            "tierOrder": [
-              "skill",
-              "talent",
-              "affix"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "3",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "3221001",
-            "rules": {
-              "talent:marksman:3201005:heart": {
-                "state": "normal"
-              },
-              "talent:marksman:3201005:heart:seek": {
-                "state": "normal"
-              },
-              "talent:marksman:3211003:shard": {
-                "state": "normal"
-              },
-              "talent:marksman:3211003:shard:wall": {
-                "state": "normal"
-              },
-              "talent:marksman:3211003:phoenix": {
-                "state": "normal"
-              },
-              "talent:marksman:3211003:phoenix:tomb": {
-                "state": "normal"
-              },
-              "talent:marksman:3211004:wave": {
-                "state": "normal"
-              },
-              "talent:marksman:3211004:wave:echo": {
-                "state": "normal"
-              },
-              "talent:marksman:3221001:twin": {
-                "state": "normal"
-              },
-              "talent:marksman:3221001:twin:spread": {
-                "state": "normal"
-              },
-              "talent:marksman:3221001:turret": {
-                "state": "normal"
-              },
-              "talent:marksman:3221001:turret:storm": {
-                "state": "ignore"
-              },
-              "talent:marksman:3221007:exec": {
-                "state": "normal"
-              },
-              "talent:marksman:3221007:exec:blood": {
-                "state": "normal"
-              },
-              "talent:marksman:3221007:king": {
-                "state": "normal"
-              },
-              "talent:marksman:3221007:king:armor": {
-                "state": "normal"
-              },
-              "talent:marksman:3221007:triple": {
-                "state": "normal"
-              },
-              "talent:marksman:3221007:triple:hunt": {
-                "state": "prefer"
-              },
-              "affix:傷害": {
-                "state": "normal"
-              },
-              "affix:範圍": {
-                "state": "normal"
-              },
-              "affix:冷卻": {
-                "state": "prefer"
-              },
-              "affix:持續": {
-                "state": "normal"
-              },
-              "affix:目標": {
-                "state": "normal"
-              },
-              "affix:發數": {
-                "state": "normal"
-              },
-              "affix:連鎖": {
-                "state": "normal"
-              },
-              "affix:貫穿": {
-                "state": "normal"
-              },
-              "affix:射程": {
-                "state": "normal"
-              },
-              "affix:攻擊距離": {
-                "state": "normal"
-              },
-              "affix:衝刺": {
-                "state": "normal"
-              },
-              "affix:鬥氣範圍": {
-                "state": "normal"
-              },
-              "affix:鬥氣球": {
-                "state": "normal"
-              },
-              "affix:召喚數": {
-                "state": "normal"
-              },
-              "affix:反彈": {
-                "state": "normal"
-              },
-              "active:3201005": {
-                "state": "ignore"
-              },
-              "active:3211003": {
-                "state": "ignore"
-              },
-              "active:3211004": {
-                "state": "normal"
-              },
-              "active:3221001": {
-                "state": "prefer"
-              },
-              "active:3221007": {
-                "state": "normal"
-              }
-            },
-            "ruleOrder": [
-              "active:3221001",
-              "talent:marksman:3221007:triple:hunt",
-              "affix:冷卻",
-              "active:3211004",
-              "active:3221007",
-              "talent:marksman:3221001:turret",
-              "talent:marksman:3221001:twin:spread",
-              "talent:marksman:3221001:twin",
-              "talent:marksman:3201005:heart",
-              "talent:marksman:3201005:heart:seek",
-              "talent:marksman:3211003:shard",
-              "talent:marksman:3211003:shard:wall",
-              "talent:marksman:3211003:phoenix",
-              "talent:marksman:3211003:phoenix:tomb",
-              "talent:marksman:3211004:wave",
-              "talent:marksman:3211004:wave:echo",
-              "talent:marksman:3221007:exec",
-              "talent:marksman:3221007:exec:blood",
-              "talent:marksman:3221007:king",
-              "talent:marksman:3221007:king:armor",
-              "talent:marksman:3221007:triple",
-              "affix:傷害",
-              "affix:範圍",
-              "affix:持續",
-              "affix:目標",
-              "affix:發數",
-              "affix:連鎖",
-              "affix:貫穿",
-              "affix:射程",
-              "affix:攻擊距離",
-              "affix:衝刺",
-              "affix:鬥氣範圍",
-              "affix:鬥氣球",
-              "affix:召喚數",
-              "affix:反彈",
-              "active:3211003",
-              "active:3201005",
-              "talent:marksman:3221001:turret:storm"
-            ]
-          },
-          "il": {
-            "jobName": "冰雷",
-            "tierOrder": [
-              "affix",
-              "talent",
-              "skill"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "off",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "auto",
-            "rules": {
-              "affix:傷害": {
-                "state": "ignore"
-              },
-              "affix:範圍": {
-                "state": "ignore"
-              },
-              "affix:冷卻": {
-                "state": "normal"
-              },
-              "affix:持續": {
-                "state": "ignore"
-              },
-              "affix:目標": {
-                "state": "ignore"
-              },
-              "affix:發數": {
-                "state": "prefer"
-              },
-              "affix:連鎖": {
-                "state": "ignore"
-              },
-              "affix:貫穿": {
-                "state": "ignore"
-              },
-              "affix:射程": {
-                "state": "ignore"
-              },
-              "affix:攻擊距離": {
-                "state": "ignore"
-              },
-              "affix:衝刺": {
-                "state": "ignore"
-              },
-              "affix:鬥氣範圍": {
-                "state": "ignore"
-              },
-              "affix:鬥氣球": {
-                "state": "ignore"
-              },
-              "affix:召喚數": {
-                "state": "ignore"
-              },
-              "affix:反彈": {
-                "state": "ignore"
-              },
-              "active:2001005": {
-                "state": "ignore"
-              },
-              "active:2201005": {
-                "state": "ignore"
-              },
-              "active:2211003": {
-                "state": "prefer"
-              },
-              "active:2221006": {
-                "state": "ignore"
-              },
-              "active:2221007": {
-                "state": "ignore"
-              }
-            },
-            "ruleOrder": [
-              "affix:發數",
-              "active:2211003",
-              "affix:冷卻",
-              "affix:傷害",
-              "affix:反彈",
-              "affix:召喚數",
-              "affix:鬥氣球",
-              "affix:鬥氣範圍",
-              "affix:衝刺",
-              "affix:攻擊距離",
-              "affix:射程",
-              "affix:貫穿",
-              "affix:連鎖",
-              "affix:目標",
-              "affix:持續",
-              "affix:範圍",
-              "active:2221007",
-              "active:2221006",
-              "active:2201005",
-              "active:2001005"
-            ]
-          },
-          "evan": {
-            "jobName": "龍魔導",
-            "tierOrder": [
-              "skill",
-              "talent",
-              "affix"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "2",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "auto",
-            "rules": {
-              "affix:傷害": {
-                "state": "normal"
-              },
-              "affix:範圍": {
-                "state": "normal"
-              },
-              "affix:冷卻": {
-                "state": "normal"
-              },
-              "affix:持續": {
-                "state": "normal"
-              },
-              "affix:目標": {
-                "state": "normal"
-              },
-              "affix:發數": {
-                "state": "normal"
-              },
-              "affix:連鎖": {
-                "state": "normal"
-              },
-              "affix:貫穿": {
-                "state": "normal"
-              },
-              "affix:射程": {
-                "state": "normal"
-              },
-              "affix:攻擊距離": {
-                "state": "normal"
-              },
-              "affix:衝刺": {
-                "state": "normal"
-              },
-              "affix:鬥氣範圍": {
-                "state": "normal"
-              },
-              "affix:鬥氣球": {
-                "state": "normal"
-              },
-              "affix:召喚數": {
-                "state": "normal"
-              },
-              "affix:反彈": {
-                "state": "normal"
-              },
-              "active:22171003": {
-                "state": "ignore"
-              },
-              "active:22111000": {
-                "state": "prefer"
-              },
-              "active:22181002": {
-                "state": "ignore"
-              },
-              "active:22171002": {
-                "state": "normal"
-              },
-              "active:22181001": {
-                "state": "ignore"
-              },
-              "talent:evan:22111000:focus": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:focus:echo": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:tail": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:tail:scale": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:roll": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:roll:mark": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:roll:multi": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:twin": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:twin:chain": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:twin:pull": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:orbit": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:orbit:copy": {
-                "state": "normal"
-              },
-              "talent:evan:22171003:orbit:burst": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:chain": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:chain:strike": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:chain:extend": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:cloud": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:cloud:hunt": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:cloud:grow": {
-                "state": "normal"
-              },
-              "talent:evan:22111000:focus:field": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:fog": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:fog:charge": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:fog:stun": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:zone": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:zone:blind": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:zone:pull": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:tide": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:tide:burn": {
-                "state": "normal"
-              },
-              "talent:evan:22181002:tide:weak": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:bite": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:bite:shadow": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:bite:exec": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:phantom": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:phantom:armor": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:phantom:focus": {
-                "state": "normal"
-              },
-              "talent:evan:22171002:tail:dive": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:breath": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:breath:pillar": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:breath:stream": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:ball": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:ball:giant": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:ball:split": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:scorch": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:scorch:circle": {
-                "state": "normal"
-              },
-              "talent:evan:22181001:scorch:chase": {
-                "state": "normal"
-              }
-            },
-            "ruleOrder": [
-              "active:22111000",
-              "active:22171002",
-              "talent:evan:22111000:focus",
-              "talent:evan:22111000:focus:echo",
-              "talent:evan:22171002:tail",
-              "talent:evan:22171002:tail:scale",
-              "talent:evan:22171003:roll",
-              "talent:evan:22171003:roll:mark",
-              "talent:evan:22171003:roll:multi",
-              "talent:evan:22171003:twin",
-              "talent:evan:22171003:twin:chain",
-              "talent:evan:22171003:twin:pull",
-              "talent:evan:22171003:orbit",
-              "talent:evan:22171003:orbit:copy",
-              "talent:evan:22171003:orbit:burst",
-              "talent:evan:22111000:chain",
-              "talent:evan:22111000:chain:strike",
-              "talent:evan:22111000:chain:extend",
-              "talent:evan:22111000:cloud",
-              "talent:evan:22111000:cloud:hunt",
-              "talent:evan:22111000:cloud:grow",
-              "talent:evan:22111000:focus:field",
-              "talent:evan:22181002:fog",
-              "talent:evan:22181002:fog:charge",
-              "talent:evan:22181002:fog:stun",
-              "talent:evan:22181002:zone",
-              "talent:evan:22181002:zone:blind",
-              "talent:evan:22181002:zone:pull",
-              "talent:evan:22181002:tide",
-              "talent:evan:22181002:tide:burn",
-              "talent:evan:22181002:tide:weak",
-              "talent:evan:22171002:bite",
-              "talent:evan:22171002:bite:shadow",
-              "talent:evan:22171002:bite:exec",
-              "talent:evan:22171002:phantom",
-              "talent:evan:22171002:phantom:armor",
-              "talent:evan:22171002:phantom:focus",
-              "talent:evan:22171002:tail:dive",
-              "talent:evan:22181001:breath",
-              "talent:evan:22181001:breath:pillar",
-              "talent:evan:22181001:breath:stream",
-              "talent:evan:22181001:ball",
-              "talent:evan:22181001:ball:giant",
-              "talent:evan:22181001:ball:split",
-              "talent:evan:22181001:scorch",
-              "talent:evan:22181001:scorch:circle",
-              "talent:evan:22181001:scorch:chase",
-              "affix:傷害",
-              "affix:範圍",
-              "affix:冷卻",
-              "affix:持續",
-              "affix:目標",
-              "affix:發數",
-              "affix:連鎖",
-              "affix:貫穿",
-              "affix:射程",
-              "affix:攻擊距離",
-              "affix:衝刺",
-              "affix:鬥氣範圍",
-              "affix:鬥氣球",
-              "affix:召喚數",
-              "affix:反彈",
-              "active:22181002",
-              "active:22181001",
-              "active:22171003"
-            ]
-          },
-          "nightlord": {
-            "jobName": "夜使者",
-            "tierOrder": [
-              "talent",
-              "affix",
-              "skill"
-            ],
-            "fallbackMode": "passive-first",
-            "useBanishOnIgnore": true,
-            "useRerollOnMiss": true,
-            "showLockedTalents": false,
-            "forcePickMinRarity": "off",
-            "autoDodgeBoss": true,
-            "dodgeSkillId": "auto",
-            "rules": {
-              "talent:nightlord:4111005:storm": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111005:storm:pull": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111005:four": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111005:four:bounce": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111002:multiple": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111002:multiple:double": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111002:multiple:triple": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111002:orbit": {
-                "state": "normal"
-              },
-              "talent:nightlord:4111002:orbit:guard": {
-                "state": "normal"
-              },
-              "talent:nightlord:4121007:homing": {
-                "state": "normal"
-              },
-              "talent:nightlord:4121007:homing:retarget": {
-                "state": "normal"
-              },
-              "talent:nightlord:4121007:fan": {
-                "state": "normal"
-              },
-              "talent:nightlord:4121007:fan:rain": {
-                "state": "normal"
-              },
-              "affix:傷害": {
-                "state": "normal"
-              },
-              "affix:範圍": {
-                "state": "normal"
-              },
-              "affix:冷卻": {
-                "state": "normal"
-              },
-              "affix:持續": {
-                "state": "normal"
-              },
-              "affix:目標": {
-                "state": "normal"
-              },
-              "affix:發數": {
-                "state": "normal"
-              },
-              "affix:連鎖": {
-                "state": "normal"
-              },
-              "affix:貫穿": {
-                "state": "normal"
-              },
-              "affix:射程": {
-                "state": "normal"
-              },
-              "affix:攻擊距離": {
-                "state": "normal"
-              },
-              "affix:衝刺": {
-                "state": "normal"
-              },
-              "affix:鬥氣範圍": {
-                "state": "normal"
-              },
-              "affix:鬥氣球": {
-                "state": "normal"
-              },
-              "affix:召喚數": {
-                "state": "normal"
-              },
-              "affix:反彈": {
-                "state": "normal"
-              },
-              "active:4001344": {
-                "state": "normal"
-              },
-              "active:4121004": {
-                "state": "normal"
-              },
-              "active:4111005": {
-                "state": "normal"
-              },
-              "active:4111002": {
-                "state": "normal"
-              },
-              "active:4121007": {
-                "state": "normal"
-              }
-            },
-            "ruleOrder": [
-              "talent:nightlord:4111005:storm",
-              "talent:nightlord:4111005:storm:pull",
-              "talent:nightlord:4111005:four",
-              "talent:nightlord:4111005:four:bounce",
-              "talent:nightlord:4111002:multiple",
-              "talent:nightlord:4111002:multiple:double",
-              "talent:nightlord:4111002:multiple:triple",
-              "talent:nightlord:4111002:orbit",
-              "talent:nightlord:4111002:orbit:guard",
-              "talent:nightlord:4121007:homing",
-              "talent:nightlord:4121007:homing:retarget",
-              "talent:nightlord:4121007:fan",
-              "talent:nightlord:4121007:fan:rain",
-              "affix:傷害",
-              "affix:範圍",
-              "affix:冷卻",
-              "affix:持續",
-              "affix:目標",
-              "affix:發數",
-              "affix:連鎖",
-              "affix:貫穿",
-              "affix:射程",
-              "affix:攻擊距離",
-              "affix:衝刺",
-              "affix:鬥氣範圍",
-              "affix:鬥氣球",
-              "affix:召喚數",
-              "affix:反彈",
-              "active:4001344",
-              "active:4121004",
-              "active:4111005",
-              "active:4111002",
-              "active:4121007"
-            ]
-          }
-        },
-        "rules": {
-          "talent:tpd_bishop_008": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_009": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_020": {
-            "state": "normal",
-            "onlyOnce": true
-          },
-          "talent:tpd_bishop_021": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_022": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_011": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_012": {
-            "state": "normal",
-            "onlyOnce": false
-          },
-          "talent:tpd_bishop_033": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_035": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_036": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_038": {
-            "state": "normal"
-          },
-          "affix:傷害": {
-            "state": "ignore"
-          },
-          "affix:範圍": {
-            "state": "ignore"
-          },
-          "affix:冷卻": {
-            "state": "normal"
-          },
-          "affix:持續": {
-            "state": "ignore"
-          },
-          "affix:目標": {
-            "state": "ignore"
-          },
-          "affix:發數": {
-            "state": "prefer",
-            "targetSkill": "神聖之箭"
-          },
-          "affix:連鎖": {
-            "state": "ignore"
-          },
-          "affix:貫穿": {
-            "state": "ignore"
-          },
-          "affix:射程": {
-            "state": "ignore"
-          },
-          "affix:攻擊距離": {
-            "state": "ignore"
-          },
-          "affix:衝刺": {
-            "state": "ignore"
-          },
-          "affix:鬥氣範圍": {
-            "state": "ignore"
-          },
-          "affix:鬥氣球": {
-            "state": "ignore"
-          },
-          "affix:召喚數": {
-            "state": "ignore"
-          },
-          "affix:反彈": {
-            "state": "ignore"
-          },
-          "active:2001004": {
-            "state": "ignore"
-          },
-          "active:2311004": {
-            "state": "ignore"
-          },
-          "active:2301005": {
-            "state": "prefer"
-          },
-          "active:2301002": {
-            "state": "normal"
-          },
-          "active:2321008": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_001": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_002": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_003": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_004": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_005": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_006": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_007": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_010": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_026": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_027": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_028": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_029": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_030": {
-            "state": "normal",
-            "onlyOnce": true
-          },
-          "talent:tpd_bishop_031": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_032": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_017": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_018": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_019": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_023": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_024": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_025": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_013": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_014": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_015": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_016": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_034": {
-            "state": "normal"
-          },
-          "talent:tpd_bishop_037": {
-            "state": "normal"
-          }
-        },
-        "ruleOrder": [
-          "active:2301005",
-          "affix:發數",
-          "active:2321008",
-          "active:2301002",
-          "affix:冷卻",
-          "talent:tpd_bishop_020",
-          "talent:tpd_bishop_030",
-          "talent:tpd_bishop_012",
-          "talent:tpd_bishop_008",
-          "talent:tpd_bishop_009",
-          "talent:tpd_bishop_021",
-          "talent:tpd_bishop_022",
-          "talent:tpd_bishop_011",
-          "talent:tpd_bishop_033",
-          "talent:tpd_bishop_035",
-          "talent:tpd_bishop_036",
-          "talent:tpd_bishop_038",
-          "talent:tpd_bishop_001",
-          "talent:tpd_bishop_002",
-          "talent:tpd_bishop_003",
-          "talent:tpd_bishop_004",
-          "talent:tpd_bishop_005",
-          "talent:tpd_bishop_006",
-          "talent:tpd_bishop_007",
-          "talent:tpd_bishop_010",
-          "talent:tpd_bishop_026",
-          "talent:tpd_bishop_027",
-          "talent:tpd_bishop_028",
-          "talent:tpd_bishop_029",
-          "talent:tpd_bishop_031",
-          "talent:tpd_bishop_032",
-          "talent:tpd_bishop_017",
-          "talent:tpd_bishop_018",
-          "talent:tpd_bishop_019",
-          "talent:tpd_bishop_023",
-          "talent:tpd_bishop_024",
-          "talent:tpd_bishop_025",
-          "talent:tpd_bishop_013",
-          "talent:tpd_bishop_014",
-          "talent:tpd_bishop_015",
-          "talent:tpd_bishop_016",
-          "talent:tpd_bishop_034",
-          "talent:tpd_bishop_037",
-          "active:2311004",
-          "active:2001004",
-          "affix:連鎖",
-          "affix:貫穿",
-          "affix:射程",
-          "affix:衝刺",
-          "affix:攻擊距離",
-          "affix:鬥氣範圍",
-          "affix:反彈",
-          "affix:召喚數",
-          "affix:鬥氣球",
-          "affix:傷害",
-          "affix:目標",
-          "affix:範圍",
-          "affix:持續"
-        ],
-        "buffOverwriteMode": "protect-rank",
-        "buffFallback": "random",
-        "buffRules": {
-          "攻擊藥水": "ignore",
-          "速度藥水": "ignore",
-          "敏捷藥水": "ignore",
-          "尋寶藥水": "prefer",
-          "攻擊藥丸": "ignore",
-          "速度藥丸": "ignore",
-          "敏捷藥丸": "ignore",
-          "尋寶藥丸": "prefer",
-          "章魚燒": "ignore",
-          "炒泡麵": "ignore",
-          "彩虹糖": "ignore",
-          "汽水": "ignore",
-          "妖精的蜂蜜": "prefer"
-        },
-        "buffOrder": [
-          "尋寶藥水",
-          "尋寶藥丸",
-          "妖精的蜂蜜",
-          "攻擊藥水",
-          "速度藥水",
-          "敏捷藥水",
-          "攻擊藥丸",
-          "速度藥丸",
-          "敏捷藥丸",
-          "章魚燒",
-          "炒泡麵",
-          "彩虹糖",
-          "汽水"
-        ],
-        "pauseReturnOnHuman": true,
-        "humanReturnDelaySec": 5,
-        "autoDodgeBoss": true,
-        "autoDodgeMobs": true,
-        "handleSpecialEvents": true,
-        "mobDodgeDist": 75,
-        "dodgeSkillId": "2301005",
-        "displayPanelOpen": false,
-        "displayFilters": {
-          "player": true,
-          "skillRange": true,
-          "boss": true,
-          "warns": true,
-          "specialEvents": true,
-          "mobs": false,
-          "mobShots": true,
-          "chests": true,
-          "magnets": true,
-          "potions": true,
-          "equips": true,
-          "currency": true,
-          "zones": true,
-          "terrain": true
-        },
-        "mapObjectOrder": [
-          "potion",
-          "special",
-          "chest",
-          "magnet",
-          "exp"
-        ],
-        "pickChestEnabled": true,
-        "pickMagnetEnabled": true,
-        "magnetMinCount": 5,
-        "magnetMinDrops": 10,
-        "magnetMaxHp": 40,
-        "pickPotionEnabled": true,
-        "potionMaxHp": 55,
-        "pickExpEnabled": true,
-        "expMinCount": 1,
-        "humanize": true,
-        "commissionSectionOpen": false,
-        "commissionAutoLock": true,
-        "commissionAutoUnlock": true,
-        "commissionAutoSubmit": true,
-        "customLockRules": [
-          {
-            "key": "name:神話耳環復原第4階段",
-            "mode": "name",
-            "id": "1032209",
-            "name": "神話耳環復原第4階段",
-            "minTier": 3,
-            "enabled": true
-          },
-          {
-            "key": "name:殘暴炎魔頭盔3",
-            "mode": "name",
-            "id": "1002430",
-            "name": "殘暴炎魔頭盔3",
-            "minTier": 4,
-            "enabled": true
-          }
-        ],
-        "customLockMode": "name",
-        "customLockMinTier": 3,
-        "expAutoProbe": false,
-        "expProbeScope": "top-3-maps",
-        "expIgnoredMapIds": [],
-        "expMinDiffIdx": 0,
-        "expProbeLockedKey": "",
-        "expProbeMinWins": 1,
-        "expSectionOpen": false,
-        "collapsed": false,
-        "ruleTab": "all",
-        "ruleSearch": "",
-        "buffTab": "all",
-        "buffSearch": "",
-        "showPassword": false,
-        "fpSmartBuild": false,
-        "coopBossLoop": false
-      }
-    }
+    "expAutoProbe": false,
+    "expProbeScope": "top-3-maps",
+    "expMinDiffIdx": 0,
+    "expProbeMinWins": 1,
+    "expSectionOpen": true,
+    "sharedPanelSettingsVersion": 1,
+    "settlementSellTiers": [
+      0,
+      1,
+      2
+    ]
   }
 }
