@@ -43,8 +43,8 @@
     "bulkKeepAffix": false,
     "tierOrder": [
       "talent",
-      "affix",
-      "skill"
+      "skill",
+      "affix"
     ],
     "fallbackMode": "passive-first",
     "useBanishOnIgnore": true,
@@ -55,11 +55,30 @@
     "jobRules": {
       "shadower": {
         "jobName": "暗影神偷",
-        "updatedAt": "2026-12-16T19:54:49.036Z",
+        "updatedAt": "2026-12-16T23:18:53.594Z",
         "tierOrder": [
+          "talent",
+          "skill",
+          "affix"
+        ],
+        "fallbackTierOrder": [
           "talent",
           "affix",
           "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "active:4221001",
+            "enabled": true,
+            "dps": 2000,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -89,7 +108,8 @@
             "onlyOnce": true
           },
           "talent:shadower:4221001:shade:spirit": {
-            "state": "normal"
+            "state": "normal",
+            "onlyOnce": false
           },
           "talent:shadower:4221001:blood": {
             "state": "ignore"
@@ -107,40 +127,40 @@
             "state": "prefer"
           },
           "affix:持續": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:目標": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:發數": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:連鎖": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:貫穿": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:射程": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:攻擊距離": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:衝刺": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:鬥氣範圍": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:鬥氣球": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:召喚數": {
-            "state": "ignore"
+            "state": "normal"
           },
           "affix:反彈": {
-            "state": "ignore"
+            "state": "normal"
           },
           "active:4211002": {
             "state": "ignore"
@@ -152,13 +172,15 @@
             "state": "ignore"
           },
           "active:4221001": {
-            "state": "normal",
+            "state": "ignore",
             "onlyOnce": false,
             "skillAffix": "cd",
             "skillAffixEnabled": true
           },
           "active:4221007": {
-            "state": "ignore"
+            "state": "ignore",
+            "onlyOnce": true,
+            "skillAffixEnabled": false
           },
           "talent:shadower:4211002:chain": {
             "state": "normal"
@@ -230,6 +252,7 @@
           "talent:shadower:4201005:burst",
           "talent:shadower:4201005:burst:judge",
           "affix:冷卻",
+          "active:4221001",
           "talent:shadower:4221001:shade:spirit",
           "talent:shadower:4221001:shade",
           "talent:shadower:4211002:chain",
@@ -250,28 +273,27 @@
           "talent:shadower:4221007:stun:back",
           "talent:shadower:4221007:stun:push",
           "talent:shadower:4221007:charge:cycle",
+          "active:4201005",
           "affix:範圍",
           "affix:傷害",
-          "active:4201005",
-          "active:4221001",
+          "affix:持續",
+          "affix:目標",
+          "affix:發數",
+          "affix:連鎖",
+          "affix:貫穿",
+          "affix:射程",
+          "affix:攻擊距離",
+          "affix:衝刺",
+          "affix:鬥氣範圍",
+          "affix:鬥氣球",
+          "affix:召喚數",
+          "affix:反彈",
           "talent:shadower:4221007:charge:tower",
           "talent:shadower:4221007:charge",
           "talent:shadower:4221001:blood:feast",
           "talent:shadower:4221001:blood",
           "talent:shadower:4211006:thief:art",
           "talent:shadower:4211006:thief",
-          "affix:反彈",
-          "affix:召喚數",
-          "affix:鬥氣球",
-          "affix:鬥氣範圍",
-          "affix:衝刺",
-          "affix:攻擊距離",
-          "affix:射程",
-          "affix:貫穿",
-          "affix:連鎖",
-          "affix:發數",
-          "affix:目標",
-          "affix:持續",
           "active:4221007",
           "active:4211006",
           "active:4211002"
@@ -284,6 +306,25 @@
           "skill",
           "affix",
           "talent"
+        ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -548,6 +589,25 @@
           "affix",
           "talent",
           "skill"
+        ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -851,6 +911,25 @@
           "talent",
           "affix"
         ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
+        ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
@@ -1140,6 +1219,25 @@
           "talent",
           "skill"
         ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
+        ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
@@ -1247,6 +1345,25 @@
           "skill",
           "talent",
           "affix"
+        ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -1531,6 +1648,25 @@
           "talent",
           "affix"
         ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
+        ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
@@ -1811,6 +1947,25 @@
           "affix",
           "skill"
         ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
+        ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
@@ -2030,6 +2185,25 @@
           "talent",
           "affix",
           "skill"
+        ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -2291,6 +2465,25 @@
           "affix",
           "skill"
         ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
+        ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
         "useRerollOnMiss": true,
@@ -2390,6 +2583,25 @@
           "talent",
           "skill",
           "affix"
+        ],
+        "fallbackTierOrder": [
+          "talent",
+          "affix",
+          "skill"
+        ],
+        "skillGates": [
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          },
+          {
+            "skill": "",
+            "enabled": false,
+            "dps": 0,
+            "seconds": 0
+          }
         ],
         "fallbackMode": "passive-first",
         "useBanishOnIgnore": true,
@@ -2555,7 +2767,8 @@
         "onlyOnce": true
       },
       "talent:shadower:4221001:shade:spirit": {
-        "state": "normal"
+        "state": "normal",
+        "onlyOnce": false
       },
       "talent:shadower:4221001:blood": {
         "state": "ignore"
@@ -2573,40 +2786,40 @@
         "state": "prefer"
       },
       "affix:持續": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:目標": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:發數": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:連鎖": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:貫穿": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:射程": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:攻擊距離": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:衝刺": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:鬥氣範圍": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:鬥氣球": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:召喚數": {
-        "state": "ignore"
+        "state": "normal"
       },
       "affix:反彈": {
-        "state": "ignore"
+        "state": "normal"
       },
       "active:4211002": {
         "state": "ignore"
@@ -2618,13 +2831,15 @@
         "state": "ignore"
       },
       "active:4221001": {
-        "state": "normal",
+        "state": "ignore",
         "onlyOnce": false,
         "skillAffix": "cd",
         "skillAffixEnabled": true
       },
       "active:4221007": {
-        "state": "ignore"
+        "state": "ignore",
+        "onlyOnce": true,
+        "skillAffixEnabled": false
       },
       "talent:shadower:4211002:chain": {
         "state": "normal"
@@ -2696,6 +2911,7 @@
       "talent:shadower:4201005:burst",
       "talent:shadower:4201005:burst:judge",
       "affix:冷卻",
+      "active:4221001",
       "talent:shadower:4221001:shade:spirit",
       "talent:shadower:4221001:shade",
       "talent:shadower:4211002:chain",
@@ -2716,28 +2932,27 @@
       "talent:shadower:4221007:stun:back",
       "talent:shadower:4221007:stun:push",
       "talent:shadower:4221007:charge:cycle",
+      "active:4201005",
       "affix:範圍",
       "affix:傷害",
-      "active:4201005",
-      "active:4221001",
+      "affix:持續",
+      "affix:目標",
+      "affix:發數",
+      "affix:連鎖",
+      "affix:貫穿",
+      "affix:射程",
+      "affix:攻擊距離",
+      "affix:衝刺",
+      "affix:鬥氣範圍",
+      "affix:鬥氣球",
+      "affix:召喚數",
+      "affix:反彈",
       "talent:shadower:4221007:charge:tower",
       "talent:shadower:4221007:charge",
       "talent:shadower:4221001:blood:feast",
       "talent:shadower:4221001:blood",
       "talent:shadower:4211006:thief:art",
       "talent:shadower:4211006:thief",
-      "affix:反彈",
-      "affix:召喚數",
-      "affix:鬥氣球",
-      "affix:鬥氣範圍",
-      "affix:衝刺",
-      "affix:攻擊距離",
-      "affix:射程",
-      "affix:貫穿",
-      "affix:連鎖",
-      "affix:發數",
-      "affix:目標",
-      "affix:持續",
       "active:4221007",
       "active:4211006",
       "active:4211002"
@@ -2811,7 +3026,7 @@
     "magnetMinDrops": 10,
     "magnetMaxHp": 40,
     "pickPotionEnabled": true,
-    "potionMaxHp": 70,
+    "potionMaxHp": 50,
     "pickExpEnabled": true,
     "expMinCount": 100,
     "humanize": true,
@@ -2877,6 +3092,25 @@
       0,
       1,
       2
+    ],
+    "fallbackTierOrder": [
+      "talent",
+      "affix",
+      "skill"
+    ],
+    "skillGates": [
+      {
+        "skill": "active:4221001",
+        "enabled": true,
+        "dps": 2000,
+        "seconds": 0
+      },
+      {
+        "skill": "",
+        "enabled": false,
+        "dps": 0,
+        "seconds": 0
+      }
     ]
   }
 }
