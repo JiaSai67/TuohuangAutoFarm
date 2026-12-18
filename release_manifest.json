@@ -1,14 +1,14 @@
 {
   "repo": "JiaSai67/TuohuangAutoFarm",
   "sealed": true,
-  "generated_at": "2026-12-18T11:07:13",
+  "generated_at": "2026-12-18T13:55:47",
   "js": {
     "file": "tuohuang_autofarm.user.js",
-    "version": "1.4.4",
-    "source_sha256": "ae47c57951491f1d622c2c7bf7dea08555622f3d98bff67ff5e5eabb47f7c41d",
+    "version": "1.4.5",
+    "source_sha256": "26e3876253f86bc7f48ee36f2d923326076b894ba1c2e2df2333be4b15f8dfdc",
     "sealed_file": "updates/tuohuang_script.dat",
-    "sealed_sha256": "731979971b9ea83815342f5af4631536b9d5b0cacd8deb05f6e349ac1c0c2f28",
-    "sealed_size": 259424,
+    "sealed_sha256": "dc496dcff80ca873ae06b07bf33ca1c5579f3343b034b5228860a7e61e1a2598",
+    "sealed_size": 260196,
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_script.dat"
   },
   "remote_ui": {
