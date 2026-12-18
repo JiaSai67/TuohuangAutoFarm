@@ -1,7 +1,7 @@
 {
   "repo": "JiaSai67/TuohuangAutoFarm",
   "sealed": true,
-  "generated_at": "2026-12-17T15:16:54",
+  "generated_at": "2026-12-18T11:07:13",
   "js": {
     "file": "tuohuang_autofarm.user.js",
     "version": "1.4.4",
@@ -19,21 +19,21 @@
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/remote_ui.dat"
   },
   "core_patch": {
-    "version": "1.2.8",
-    "min_app_version": "1.2.7",
+    "version": "1.2.9",
+    "min_app_version": "1.2.9",
     "sealed_file": "updates/tuohuang_core.bin",
     "modules": 10,
-    "sealed_size": 338082,
-    "sealed_sha256": "4b541877b381fdf400db1ad196ff87207942e116b98a046d4bedc56cdc5682ec",
+    "sealed_size": 344573,
+    "sealed_sha256": "355593d0907ef175fae2c9209a0b6fdc737d12922dc1af9d46cf03e44f7427b9",
     "sealed_url": "https://raw.githubusercontent.com/JiaSai67/TuohuangAutoFarm/main/updates/tuohuang_core.bin"
   },
   "exe": {
-    "file": "TuohuangAutoFarm_V1.2.8.exe",
-    "version": "1.2.8",
-    "tag_name": "v1.2.8",
-    "sha256": "a447ee73b0f49355eec7f0cee7e713f2f3f7e976b59fe38de9f871f83c28d607",
-    "size": 108648544,
-    "download_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/download/v1.2.8/TuohuangAutoFarm_V1.2.8.exe",
-    "release_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/tag/v1.2.8"
+    "file": "TuohuangAutoFarm_V1.2.9.exe",
+    "version": "1.2.9",
+    "tag_name": "v1.2.9",
+    "sha256": "70f0a414005f44fd06e0168604f8122514890f6a753ed5f99f551aaaa4722ccd",
+    "size": 108522219,
+    "download_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/download/v1.2.9/TuohuangAutoFarm_V1.2.9.exe",
+    "release_url": "https://github.com/JiaSai67/TuohuangAutoFarm/releases/tag/v1.2.9"
   }
 }
